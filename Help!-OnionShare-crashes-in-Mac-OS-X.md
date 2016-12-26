@@ -1,0 +1,7 @@
+Are you using Mac OS X and OnionShare is crashing for you? Sorry! This is a [known bug](https://github.com/micahflee/onionshare/issues/274), and it's very annoying to track down and fix.
+
+It seems to be not related to the version of Mac OS X you're using, but rather what model Mac hardware you have. Specifically, old Macs seem to crash with an "illegal instruction" error, and newer Macs seem to work fine. The bug is also only related to packaging OnionShare into a Mac app bundle, not the OnionShare python code itself. In fact, other software that uses a similar stack (python and Qt) has the exact same problem. The python binary that gets shipped inside of the `OnionShare.app` bundle crashes on some computers, but not on others. This problem does not exist in Windows or Linux. It is a Mac OS X-only bug.
+
+## Workaround
+
+We're working on a fix, but it's slow going. In the meantime, you can get OnionShare working right now just by compiling it yourself on your own computer. Just follow the [Mac OS X build instructions](https://github.com/micahflee/onionshare/blob/master/BUILD.md#mac-os-x) up until you execute `install/build_osx.sh`. This will give you an `OnionShare.app` bundle which you can drag into your Applications folder, and this one will work on your computer without crashing.
