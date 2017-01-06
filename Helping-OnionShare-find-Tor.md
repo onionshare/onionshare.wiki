@@ -18,7 +18,17 @@ Open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How sho
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-torbrowser-custom-location-osx.png)
 
-# Using a system tor in Mac OS X
+## Tor Browser 6.5+ in Windows
+
+## Tor Browser 6.5+ in Linux
+
+# Using a system tor
+
+If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor.
+
+Here are instructions for different operating systems
+
+## Using a system tor in Mac OS X
 
 First, install [Homebrew](http://brew.sh/) if you don't already have it. Then, install tor:
 
@@ -44,3 +54,7 @@ brew services start tor
 Now open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How should I connect to Tor?" choose "Connect using socket file", and set the socket file to be `/usr/local/var/run/tor/control.socket`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-osx.png)
+
+## Using a system tor in Windows
+
+## Using a system tor in Linux
