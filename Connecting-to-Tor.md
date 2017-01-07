@@ -16,7 +16,7 @@ Open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How sho
 
 # Using a system tor
 
-If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor. (If your system tor is older than 0.2.7.1 it won't support ephemeral onion services. I recommend you run the latest stable version of tor instead.)
+If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor. (If your system tor is older than `0.2.7.1` it won't support ephemeral onion services, and if it's older than `0.2.9.8` it won't support stealth onion services. I recommend you run the latest stable version of tor instead.)
 
 Here are instructions for different operating systems:
 
