@@ -10,19 +10,19 @@ The simplest way to use OnionShare is to open Tor Browser in the background. [Do
 
 Starting with Tor Browser 6.5, OnionShare will need to know exactly where Tor Browser is installed to connect to tor. The automatic settings will try the default location where Tor Browser normally is installed (in `/Applications`), but if you install your Tor Browser somewhere else, you'll need to tell OnionShare where to find your Tor Browser data.
 
-For this example, I'm assuming that Tor Browser is installed at `/Users/user/Desktop/TorBrowser`. When you run Tor Browser from a custom location, it creates a folder called `TorBrowser-Data` in the same folder as your `TorBrowser` folder -- in this case, `/Users/user/Desktop/TorBrowser-Data`. This data folder contains a socket file that OnionShare needs to use to connect to tor.
-
 Open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How should I connect to Tor?" choose "Connect using socket file", and set the socket file to be `/Users/user/Desktop/TorBrowser-Data/Tor/control.socket` (but change the `/Users/user/Desktop` part to where your `TorBrowser-Data` folder is). Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-torbrowser-custom-location-osx.png)
 
-## Tor Browser 6.5+ in Windows
-
 # Using a system tor
 
-If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor. (If you're system tor is older than 0.2.7.1, you might run into trouble because it doesn't support ephemeral onion services. I recommend you run the latest stable version of tor instead.)
+If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor. (If your system tor is older than 0.2.7.1 it won't support ephemeral onion services. I recommend you run the latest stable version of tor instead.)
 
 Here are instructions for different operating systems:
+
+## Using a system tor in Windows
+
+There does not appear to be a simple way to install a system tor in Windows at the moment.
 
 ## Using a system tor in Mac OS X
 
@@ -50,8 +50,6 @@ brew services start tor
 Now open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How should I connect to Tor?" choose "Connect using socket file", and set the socket file to be `/usr/local/var/run/tor/control.socket`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-osx.png)
-
-## Using a system tor in Windows
 
 ## Using a system tor in Linux
 
