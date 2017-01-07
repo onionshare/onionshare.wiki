@@ -22,7 +22,37 @@ Here are instructions for different operating systems:
 
 ## Using a system tor in Windows
 
-There does not appear to be a simple way to install a system tor in Windows at the moment.
+This is fairly advanced. You'll need to know how edit plaintext files and do stuff as an administrator.
+
+Download the Tor Expert Bundle for Windows. You can get the latest version from [here](https://www.torproject.org/download/download.html.en) (expand Microsoft Windows, and the Expert Bundle is right below Tor Browser). Extract the zip file, and copy the extracted folder to `C:\Program Files (x86)\`, and rename the folder to `tor-win32`, so that inside that folder is the `Data` and `Tor` folders.
+
+Make up a control port password. I'm going to use `comprised stumble rummage work avenging construct volatile` as my password. Now open a command prompt as an administrator, and use `tor.exe --hash-password` to generate a hash of your password. For example:
+
+```cmd
+cd "C:\Program Files (x86)\tor-win32\Tor"
+tor.exe --hash-password "comprised stumble rummage work avenging construct volatile"
+```
+
+The hashed password output is displayed after some warnings (which you can ignore). In my case, it was `16:00322E903D96DE986058BB9ABDA91E010D7A863768635AC38E213FDBEF`.
+
+Now create a new text file at `C:\Program Files (x86)\tor-win32\torrc` and put this in it, replacing the `HashedControlPassword` with the one you just generated:
+
+```
+ControlPort 9051
+HashedControlPassword 16:00322E903D96DE986058BB9ABDA91E010D7A863768635AC38E213FDBEF
+```
+
+In your administrator command prompt, install tor as a service using the appropriate `torrc` file you just created (see [here](https://www.torproject.org/docs/faq.html.en#NTService) for more information on doing this). Like this:
+
+```cmd
+tor.exe --service install -options -f "C:\Program Files (x86)\tor-win32\torrc"
+```
+
+You're now running a system tor in Windows!
+
+Open OnionShare. Click File > Settings. Under "How should I connect to Tor?" choose "Connect using control port", and set the control port host to `127.0.0.1` and the port to `9051`. Under "Tor authentication options" choose "Password" and set the password to your password, in my case `comprised stumble rummage work avenging construct volatile`. Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+
+![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-windows-control-port-password.png)
 
 ## Using a system tor in Mac OS X
 
