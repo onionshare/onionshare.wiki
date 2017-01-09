@@ -14,7 +14,7 @@ Open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How sho
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-torbrowser-custom-location-osx.png)
 
-# Using a system tor
+# Using a system Tor
 
 If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you can install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor.
 
@@ -22,7 +22,7 @@ If you don't want to always have to worry about Tor Browser being open in the ba
 
 Here are instructions for different operating systems:
 
-## Using a system tor in Windows
+## Using a system Tor in Windows
 
 This is fairly advanced. You'll need to know how edit plaintext files and do stuff as an administrator.
 
@@ -50,13 +50,13 @@ In your administrator command prompt, install tor as a service using the appropr
 tor.exe --service install -options -f "C:\Program Files (x86)\tor-win32\torrc"
 ```
 
-You're now running a system tor in Windows!
+You're now running a system Tor in Windows!
 
 Open OnionShare. Click File > Settings. Under "How should I connect to Tor?" choose "Connect using control port", and set the control port host to `127.0.0.1` and the port to `9051`. Under "Tor authentication options" choose "Password" and set the password to your password, in my case `comprised stumble rummage work avenging construct volatile`. Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-windows-control-port-password.png)
 
-## Using a system tor in Mac OS X
+## Using a system Tor in Mac OS X
 
 First, install [Homebrew](http://brew.sh/) if you don't already have it. Then, install tor:
 
@@ -83,7 +83,7 @@ Now open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-osx.png)
 
-## Using a system tor in Linux
+## Using a system Tor in Linux
 
 First, install the tor package. If you're using Debian, Ubuntu, or a similar Linux distro, I recommend you use Tor Project's [official repository](https://www.torproject.org/docs/debian.html.en). For example, in Ubuntu 16.04:
 
