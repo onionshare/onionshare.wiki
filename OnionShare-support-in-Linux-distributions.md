@@ -1,0 +1,31 @@
+As of version 1.0, OnionShare uses ephemeral onion services, which requires **tor 0.2.7.1** and **python3-stem 1.4.0**. To use the stealth onion service feature, OnionShare requires **tor 0.2.9.1** and **python3-stem 1.5.0**.
+
+But older Linux distributions don't always have new enough packages. Here's how OnionShare is currently supported.
+
+## Debian 9 (Squeeze)
+
+Squeeze comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
+
+## Debian 8 (Jessie)
+
+Jessie comes with **tor 0.2.5.12** and **python3-stem 1.2.2** -- both are too old for OnionShare to work. However, the jessie-backports repository comes with **tor 0.2.9.9** and **python3-stem 1.4.1b**. Here's how you add jessie-backports and install tor and python3-stem from it (as root):
+
+```sh
+echo deb http://ftp.debian.org/debian jessie-backports main >> /etc/apt/sources.list
+apt update
+apt install -t jessie-backports tor python3-stem
+```
+
+So in Jessie with jessie-backports, you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+
+## Ubuntu 17.04 (Zesty)
+
+Zesty comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
+
+## Ubuntu 16.10 (Yakkety)
+
+Yakkety comes with **tor 0.2.8.8** and **python3-stem 1.4.1b. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+
+## Ubuntu 16.04 LTS (Xenial)
+
+Xenial comes with tor 0.2.7.6 and python3-stem 1.4.1b. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
