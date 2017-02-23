@@ -6,7 +6,7 @@ With normal onion services, anyone that knows your onion address can connect to 
 
 This is what stealth onion services are. If you're using a stealth onion service and an attacker learns your onion address, they still can't connect to it. To connect, you need to edit your Tor configuration file and add a secret `HidServAuth` string to it. This way, even malicious Tor nodes that are hidden service directories can't connect to your OnionShare service at all.
 
-As long as you're using a new enough version of Tor (such as the latest Tor Browser), OnionShare's stealth onion services will work fine in Windows and macOS X. Check the [Linux support](https://github.com/micahflee/onionshare/wiki/OnionShare-support-in-Linux-distributions) page in the wiki for details on support in Linux distributions.
+As long as you're using a new enough version of Tor (such as the latest Tor Browser), OnionShare's stealth onion services will work fine in Windows and macOS X. Check the [Linux support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support) page in the wiki for details on support in Linux distributions.
 
 ## How to send files with stealth onion services
 
