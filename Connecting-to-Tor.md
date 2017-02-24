@@ -1,5 +1,3 @@
-_These instructions are for OnionShare 1.0, which has not been released yet._
-
 OnionShare does not come with its own version of tor. Instead, you need to have tor running in the background. The simplest option is to just keep Tor Browser open in the background while you use OnionShare, but it's also possible to install tor system-wide and configure OnionShare to use that.
 
 # Using Tor Browser
