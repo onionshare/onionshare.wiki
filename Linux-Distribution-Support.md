@@ -24,8 +24,8 @@ Zesty comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fu
 
 ## Ubuntu 16.10 (Yakkety)
 
-Yakkety comes with **tor 0.2.8.8** and **python3-stem 1.4.1b. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+Yakkety comes with **tor 0.2.8.8** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
 
 ## Ubuntu 16.04 LTS (Xenial)
 
-Xenial comes with tor 0.2.7.6 and python3-stem 1.4.1b. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+Xenial comes with **tor 0.2.7.6** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
