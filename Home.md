@@ -6,7 +6,7 @@ OnionShare lets you securely and anonymously share files of any size. It works b
 
 # How to Use
 
-Before you can share files, you need to open [Tor Browser](https://www.torproject.org/) in the background. This will provide the Tor service that OnionShare uses to start the onion service.
+Before you can share files, you need to open [Tor Browser](https://www.torproject.org/) in the background (or [install and run a system Tor service](https://www.torproject.org/docs/debian.html.en#debian)). This will provide the Tor service that OnionShare uses to start the onion service.
 
 Open OnionShare and drag and drop files and folders you wish to share, and click Start Sharing. It will show you a .onion URL such as `http://asxmi4q6i7pajg2b.onion/egg-cain` and copy it to your clipboard. This is the secret URL that can be used to download the file you're sharing. If you'd like multiple people to be able to download this file, uncheck the "close automatically" checkbox.
 
