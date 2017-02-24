@@ -2,9 +2,9 @@ As of version 1.0, OnionShare uses ephemeral onion services, which requires **to
 
 But older Linux distributions don't always have new enough packages. Here's how OnionShare is currently supported.
 
-## Debian 9 (Squeeze)
+## Debian 9 (Stretch)
 
-Squeeze comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
+Stretch comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
 
 ## Debian 8 (Jessie)
 
