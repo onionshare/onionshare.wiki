@@ -48,6 +48,38 @@ When developing, it's convenient to add the --debug flag to either the dev scrip
 
 This flag prints a lot of helpful messages to stdout, such as when certain objects are initialised, when events occur (such as buttons clicked, settings saved or reloaded), and flags sent to functions such as starting the onion web server.
 
+```
+Miguels-MacBook-Pro:onionshare miguel$ ./dev_scripts/onionshare-gui  --debug
+Onionshare 1.1.dev1 | https://onionshare.org/
+[May 23 2017 10:18:54] Onion.__init__
+[May 23 2017 10:18:54] OnionShare.__init__
+[May 23 2017 10:18:54] OnionShareGui.__init__
+[May 23 2017 10:18:54] Settings.__init__
+[May 23 2017 10:18:54] Settings.load
+[May 23 2017 10:18:55] TorConnectionDialog.__init__
+[May 23 2017 10:18:55] TorConnectionDialog.start
+[May 23 2017 10:18:55] TorConnectionThread.__init__
+[May 23 2017 10:18:55] TorConnectionThread.run
+[May 23 2017 10:18:55] Onion.connect
+[May 23 2017 10:18:56] TorConnectionDialog._connected_to_tor
+[May 23 2017 10:18:56] UpdateThread.__init__
+[May 23 2017 10:18:56] UpdateThread.run
+[May 23 2017 10:18:56] UpdateChecker.__init__
+[May 23 2017 10:18:56] UpdateChecker.check: force=False
+[May 23 2017 10:18:56] Settings.__init__
+[May 23 2017 10:18:56] Settings.load
+[May 23 2017 10:19:01] OnionShareGui.start_server
+[May 23 2017 10:19:01] OnionShare.set_stealth: stealth=False
+[May 23 2017 10:19:01] OnionShare.start_onion_service
+[May 23 2017 10:19:01] Onion.start_onion_service
+Configuring onion service on port 17620.
+Starting ephemeral Tor onion service and awaiting publication
+[May 23 2017 10:19:44] OnionShareGui.start_server_step2
+ * Running on http://127.0.0.1:17620/ (Press CTRL+C to quit)
+[May 23 2017 10:19:44] OnionShareGui.start_server_step3
+[May 23 2017 10:19:44] OnionShareGui.copy_url
+```
+
 You can add your own debug messages by implementing the 'log' function from onionshare/common e.g:
 
 ```
