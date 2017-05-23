@@ -1,4 +1,4 @@
-# Developing Onionshare
+# Getting started
 
 To get started developing for Onionshare, you should clone this repo, and then consult the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md) page. That page contains the technical instructions and commands necessary to install dependencies, depending on your platform.
 
