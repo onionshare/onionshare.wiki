@@ -18,7 +18,7 @@ For example, to start the GUI based on the current source code in your working c
 
 Note that the dev scripts do not support 'bundled tor' mode when running on Windows or Mac OS. Instead, it's recommended to use the traditional method of starting Tor Browser in the background.
 
-There is also the option to not use Tor at all, by passing the ```--local-only``` flag.
+There is also the option to not use Tor at all, by passing the ```--local-only``` flag. When in local-only mode, the Onion Service is instead set up as a simple local server (still bound to 127.0.0.1 and a random high-numbered port) rather than a Hidden Service reachable via the Tor network.
 
 You can use ```--help``` to obtain info on other available flags. 
 
