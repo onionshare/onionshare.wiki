@@ -14,4 +14,4 @@ If you can't find a solution in the wiki, please [check the issue queue](https:/
 
 # Raise an issue
 
-If you can't find a solution to your problem, or you wish to ask a question or suggest a new feature, please [file an issue](https://github.com/micahflee/onionshare/issues/new) in the Github issue tracker. This requires creating an account on Github.com, [which is quite easy](https://help.github.com/articles/signing-up-for-a-new-github-account/).
+If you can't find a solution to your problem, or you wish to ask a question or suggest a new feature, please [file an issue](https://github.com/micahflee/onionshare/issues/new) in the Github issue tracker. This requires creating an account on Github.com, [which is quite easy, and free](https://help.github.com/articles/signing-up-for-a-new-github-account/).
