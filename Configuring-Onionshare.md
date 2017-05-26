@@ -44,9 +44,12 @@ This setting is not shown for Linux users. Instead, Linux users should rely on t
 
 ## How should Onionshare connect to Tor?
 
-This area allows the user to configure the method with which to connect to Tor, which is necessary to share files.
+Several options exist for obtaining a Tor connection:
 
-Several options exist for obtaining a Tor connection. 
+*  Use Tor that is bundled with OnionShare
+*  Attempt automatic configuration with Tor Browser
+*  Connect using (Tor) control port
+*  Connect using (Tor) socket file
 
 In version 1.1, 'Use Tor that is bundled with Onionshare' is usually the easiest and most convenient setting. For more information on the other options available, please visit [this page](Connecting-to-Tor).
 
