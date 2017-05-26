@@ -50,7 +50,17 @@ Several options exist for obtaining a Tor connection.
 
 In version 1.1, 'Use Tor that is bundled with Onionshare' is usually the easiest and most convenient setting. For more information on the other options available, please visit [this page](Connecting-to-Tor).
 
-# (Advanced) Where are my settings stored?
+# FAQ
+
+## Why can't I click the Settings icon?
+
+You cannot click or modify the settings if you have an active share running.
+
+Stop the share and then you will be able to modify the settings. 
+
+Once you have saved the settings, you can start a new share.
+
+## Where are the settings stored?
 
 The settings are stored in a JSON file on your computer. When you click 'Save' in the settings dialog, the settings are re-written to the JSON file and Onionshare reloads its settings from that file.
 
@@ -58,15 +68,15 @@ If you have changed the Tor connection method, then clicking Save will also 'reb
 
 The location of the JSON file varies depending on your Operating System:
 
-## Linux
+### Linux
 
 In ~/.config/onionshare/onionshare.json
 
-## Mac OS
+### Mac OS
 
 In ~/Library/Application Support/Onionshare/onionshare.json
 
-## Windows
+### Windows
 
 In %APPDATA%\Onionshare\onionshare.json
 
