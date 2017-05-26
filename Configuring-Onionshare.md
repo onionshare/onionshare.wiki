@@ -51,7 +51,9 @@ Several options exist for obtaining a Tor connection:
 *  Connect using (Tor) control port
 *  Connect using (Tor) socket file
 
-In version 1.1, 'Use Tor that is bundled with Onionshare' is usually the easiest and most convenient setting. For more information on the other options available, please visit [this page](Connecting-to-Tor).
+From version 1.1, 'Use Tor that is bundled with Onionshare' is usually the easiest and most convenient setting, because it requires no further action from the user to set up.
+
+For more information on the other options available, please visit [this page](Connecting-to-Tor).
 
 # FAQ
 
