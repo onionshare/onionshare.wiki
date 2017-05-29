@@ -1,0 +1,43 @@
+OnionShare is capable of having most of its interface translated into other languages, making it easier for people all around the world to use it.
+
+Locale files (including the default English) are stored in JSON files within the OnionShare codebase.
+
+## How to add or improve translations
+
+### Step 1 - clone or fork
+
+Clone this repository with Git (or even better, fork the repository so that you can send a pull request later)
+
+### Step 2. Pick or create your locale
+
+Choose your locale file (or create a new one)
+
+For example, to edit the French locale, open the file 'fr.json' 
+
+### Step 3. Update strings
+
+You can now update or add new strings for keys in the json file.
+
+For example, to add a translation for the notification bubble when a user starts downloading a share, you would add or update a line in the json with the key 'systray_download_started_title', as referenced from the English json:
+
+```
+    "systray_download_started_message": "A user started downloading your files",
+```
+
+Keep the key name the same, and add the equivalent sentence that makes sense in your language.
+
+The goal is to have an equivalent entry for every one of the 'keys' found in the en.json file.
+
+If the key doesn't exist in your language's json file, then you should create it. 
+
+You must not add two entries with the same key name (instead update the existing entry).
+
+### Step 4. Contribute your change!
+
+Make a pull request or send a patch
+
+You can now open a pull request for your forked copy of the repository.
+
+Or, if you didn't fork, please provide a patch in the issue queue.
+
+Thanks for helping translate OnionShare!
