@@ -10,7 +10,9 @@ Clone this repository with Git (or even better, [fork the repository](https://he
 
 ### Step 2. Pick or create your locale
 
-Choose your locale file (or create a new one)
+The locale files are located in share/locale/ within the codebase. Each file is represented by its language code and the extension .json.
+
+Choose your locale file (or create a new one in that directory)
 
 For example, to edit the French locale, open the file 'fr.json' 
 
