@@ -24,7 +24,7 @@ For example, to add a translation for the notification bubble when a user starts
     "systray_download_started_message": "A user started downloading your files",
 ```
 
-Keep the key name the same, and add the equivalent sentence that makes sense in your language.
+Keep the key name on the left the same, and on the right, replace with the equivalent sentence that makes sense in your language.
 
 The goal is to have an equivalent entry for every one of the 'keys' found in the en.json file.
 
