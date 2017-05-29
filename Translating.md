@@ -6,7 +6,7 @@ Locale files (including the default English) are stored in JSON files within the
 
 ### Step 1 - clone or fork
 
-Clone this repository with Git (or even better, fork the repository so that you can send a pull request later)
+Clone this repository with Git (or even better, [fork the repository](https://help.github.com/articles/fork-a-repo/) so that you can send a pull request later)
 
 ### Step 2. Pick or create your locale
 
@@ -36,7 +36,7 @@ You must not add two entries with the same key name (instead update the existing
 
 Make a pull request or send a patch
 
-You can now open a pull request for your forked copy of the repository.
+You can now [open a pull request](https://help.github.com/articles/creating-a-pull-request) for your forked copy of the repository.
 
 Or, if you didn't fork, please provide a patch in the issue queue.
 
