@@ -1,5 +1,3 @@
-_These instructions are for OnionShare 1.1._
-
 # OnionShare settings
 
 You can access Settings by clicking on the 'cog' icon in the bottom right corner of the OnionShare application.
