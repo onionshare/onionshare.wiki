@@ -1,22 +1,25 @@
-OnionShare does not come with its own version of tor. Instead, you need to have tor running in the background. The simplest option is to just keep Tor Browser open in the background while you use OnionShare, but it's also possible to install tor system-wide and configure OnionShare to use that.
+There are several options for how OnionShare might connect to Tor that are available in the [Settings](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare):
 
-# Using Tor Browser
+* Use Tor that is bundled with OnionShare
+* Attempt automatic configuration with Tor Browser
+* Connect using control port
+* Connect using socket file
 
-The simplest way to use OnionShare is to open Tor Browser in the background. [Download it here](https://www.torproject.org/) if you don't already have it. Try using OnionShare, and hopefully this will just work. If it works, you can ignore the rest of this document.
+# Use Tor that is bundled with OnionShare
 
-## Tor Browser 6.5+ in Mac OS X, in a non-default location
+This is the default way that OnionShare connects to Tor, and it's also the simplest and most reliable way. For this reason, it's recommended for most users.
 
-Starting with Tor Browser 6.5, OnionShare will need to know exactly where Tor Browser is installed to connect to tor. The automatic settings will try the default location where Tor Browser normally is installed (in `/Applications`), but if you install your Tor Browser somewhere else, you'll need to tell OnionShare where to find your Tor Browser data.
+When you open OnionShare, it will launch a Tor process in the background that's configured specifically for OnionShare to use. This Tor process won't interfere with other Tor processes on your computer, so you're free to run Tor Browser or use a system Tor in the background.
 
-Open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How should I connect to Tor?" choose "Connect using socket file", and set the socket file to be `/Users/user/Desktop/TorBrowser-Data/Tor/control.socket` (but change the `/Users/user/Desktop` part to where your `TorBrowser-Data` folder is). Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+# Attempt automatic configuration with Tor Browser
 
-![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-torbrowser-custom-location-osx.png)
+You can configure OnionShare to connect to the Tor that comes with Tor Browser. First, [download Tor Browser here](https://www.torproject.org/) if you don't already have it. With this setting selected, you need to keep Tor Browser open in the background while you're using OnionShare.
 
-# Using a system Tor
+# Connect using control port or socket file
 
-If you don't want to always have to worry about Tor Browser being open in the background while you're using OnionShare, you can install tor system-wide and use that instead. You'll need to configure OnionShare so that it knows how to connect to your system tor.
+If you'd like, you can install Tor system-wide and configure OnionShare to connect to that. Or you can even connect to Tor that's running on a different operating system, for example if you'd like to run OnionShare in a [Whonix](https://www.whonix.org/) workstation, where the Tor process itself runs in a Whonix gateway.
 
-(If your tor is older than `0.2.7.1` it won't support ephemeral onion services, and if it's older than `0.2.9.8` it won't support stealth onion services. I recommend you always run the latest stable version of tor, as opposed to old versions that might be in your operating system's package repository.)
+(Note that if your version of Tor is older than `0.2.7.1` it won't support ephemeral onion services, and if it's older than `0.2.9.8` it won't support stealth onion services. You always run the latest stable version of Tor, as opposed to old versions that might be in your operating system's package repository.)
 
 Here are instructions for different operating systems:
 
