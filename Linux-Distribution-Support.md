@@ -1,4 +1,4 @@
-As of version 1.0, OnionShare uses ephemeral onion services, which requires **tor 0.2.7.1** and **python3-stem 1.4.0**. To use the stealth onion service feature, OnionShare requires **tor 0.2.9.1** and **python3-stem 1.5.0**.
+OnionShare uses ephemeral onion services, which requires **tor 0.2.7.1** and **python3-stem 1.4.0**. To use the stealth onion service feature, OnionShare requires **tor 0.2.9.1** and **python3-stem 1.5.0**.
 
 But older Linux distributions don't always have new enough packages. Here's how OnionShare is currently supported.
 
