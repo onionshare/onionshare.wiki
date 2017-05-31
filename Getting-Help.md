@@ -1,12 +1,12 @@
-If you need help with Onionshare, please follow the instructions below.
+If you need help with OnionShare, please follow the instructions below.
 
 ## Check the wiki
 
-The [Onionshare wiki](wiki) (what you are reading right now) contains a lot of information about Onionshare, including how to configure and use it.
+The [OnionShare wiki](wiki) (what you are reading right now) contains a lot of information about OnionShare, including how to configure and use it.
 
 Please check the wiki to see if a solution to your problem is explained there.
 
-The Onionshare application also has a 'Help' button in the Settings dialog, which will take you to this wiki.
+The OnionShare application also has a 'Help' button in the Settings dialog, which will take you to this wiki.
 
 ## Check the issue queue
 
