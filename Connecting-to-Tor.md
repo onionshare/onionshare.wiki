@@ -53,7 +53,7 @@ tor.exe --service install -options -f "C:\Program Files (x86)\tor-win32\torrc"
 
 You're now running a system Tor in Windows!
 
-Open OnionShare. Click File > Settings. Under "How should I connect to Tor?" choose "Connect using control port", and set the control port host to `127.0.0.1` and the port to `9051`. Under "Tor authentication options" choose "Password" and set the password to your password, in my case `comprised stumble rummage work avenging construct volatile`. Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+Open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using control port", and set the control port host to `127.0.0.1` and the port to `9051`. Under "Tor authentication options" choose "Password" and set the password to your password, in my case `comprised stumble rummage work avenging construct volatile`. Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-windows-control-port-password.png)
 
@@ -80,7 +80,7 @@ And start the system tor service:
 brew services start tor
 ```
 
-Now open OnionShare. In the menu bar, click OnionShare > Preferences. Under "How should I connect to Tor?" choose "Connect using socket file", and set the socket file to be `/usr/local/var/run/tor/control.socket`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+Open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using socket file", and set the socket file to be `/usr/local/var/run/tor/control.socket`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-osx.png)
 
