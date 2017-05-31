@@ -1,6 +1,6 @@
 ## Getting started
 
-To get started developing for Onionshare, you should clone this repo, and then consult the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md) page. That page contains the technical instructions and commands necessary to install dependencies, depending on your platform.
+To get started developing for OnionShare, you should clone this repo, and then consult the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md) page. That page contains the technical instructions and commands necessary to install dependencies, depending on your platform.
 
 ## Running OnionShare without making a package
 
@@ -16,7 +16,7 @@ For example, to start the GUI based on the current source code in your working c
 ./dev_scripts/onionshare-gui
 ```
 
-Note that the dev scripts do not support 'bundled tor' mode when running on Windows or Mac OS. Instead, it's recommended to use the traditional method of starting Tor Browser in the background.
+Note that the dev scripts do not support 'bundled tor' mode when running on Windows or macOS. Instead, you should start Tor Browser in the background, or use a system tor. For more information see [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor).
 
 If using Debian Jessie, bundled Tor will work if you obtain newer Tor and Stem - see the [Linux Distribution Support](Linux-Distribution-Support) page.
 
@@ -38,17 +38,19 @@ The resulting package is now available in the dist/ subfolder and can be execute
 ./dist/OnionShare.app/Contents/MacOS/onionshare-gui
 ```
 
-If you subsequently modify a .py file, re-running the install script will detect the changed file and re-bundle up the necessary bits. Or to completely re-bundle (which on OS X would then mean re-downloading Tor from the Tor Browser dmg), you can remove the dist dir and re-run the script.
+If you subsequently modify a .py file, re-running the install script will detect the changed file and re-bundle up the necessary bits. Or to completely re-bundle (which on macOS would then mean re-downloading Tor from the Tor Browser dmg), you can remove the dist dir and re-run the script.
+
+See `BUILD.md` for instructions in Windows and macOS.
 
 ## Debugging
 
-When developing, it's convenient to add the --debug flag to either the dev script (see above), or as an arg to your packaged version.
+When developing, it's convenient to add the `--debug` flag to either the dev script (see above), or as an arg to your packaged version.
 
 ```
 ./dist/OnionShare.app/Contents/MacOS/onionshare-gui --debug
 ```
 
-This flag prints a lot of helpful messages to stdout, such as when certain objects are initialised, when events occur (such as buttons clicked, settings saved or reloaded), and flags sent to functions such as starting the onion web server.
+This flag prints a lot of helpful messages to stdout, such as when certain objects are initialized, when events occur (such as buttons clicked, settings saved or reloaded), and flags sent to functions such as starting the onion web server.
 
 ```
 Miguels-MacBook-Pro:onionshare miguel$ ./dev_scripts/onionshare-gui  --debug
@@ -92,6 +94,6 @@ This can be useful when learning the chain of events that occur when using the a
 
 ## Writing tests
 
-Onionshare is in the process of implementing QtTest/unittest (for GUI tests), and pytest for actually running these as well as CLI tests.
+OnionShare is in the process of implementing QtTest/unittest (for GUI tests), and pytest for actually running these as well as CLI tests.
 
 This is a work in progress. To help out or keep up to date on developments, watch this [ticket](https://github.com/micahflee/onionshare/issues/404).
