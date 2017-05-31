@@ -10,17 +10,17 @@ Clone this repository with Git (or even better, [fork the repository](https://he
 
 ### Step 2. Pick or create your locale
 
-The locale files are located in share/locale/ within the codebase. Each file is represented by its language code and the extension .json.
+The locale files are located in `share/locale/` within the codebase. Each file is represented by its language code and the extension `.json`.
 
-For example, to edit the French locale, open the file 'fr.json'.
+For example, to edit the French locale, open the file `fr.json`.
 
-If your language is not in the list of files, just create a new file. You may want to copy the en.json so you have a full list of keys with which to replace the translations for (see the next step).
+If your language is not in the list of files, just create a new file. You may want to copy the `en.json` so you have a full list of keys with which to replace the translations for (see the next step).
 
 ### Step 3. Update strings
 
 You can now update or add new strings for keys in the json file.
 
-For example, to add a translation for the notification bubble when a user starts downloading a share, you would add or update a line in the json with the key 'systray_download_started_title', as referenced from the English json:
+For example, to add a translation for the notification bubble when a user starts downloading a share, you would add or update a line in the json with the key `systray_download_started_title`, as referenced from the English json:
 
 ```
     "systray_download_started_message": "A user started downloading your files",
