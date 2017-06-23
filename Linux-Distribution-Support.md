@@ -25,7 +25,7 @@ echo "deb http://deb.torproject.org/torproject.org jessie main" | sudo tee -a /e
 gpg --keyserver keys.gnupg.net --recv A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
 sudo apt-get update
-sudo apt-get install -y tor python-pip3
+sudo apt-get install -y tor python3-pip
 sudo pip3 install stem
 ```
 
