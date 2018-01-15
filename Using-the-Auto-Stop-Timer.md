@@ -12,8 +12,6 @@ You can use this timer to set a date or time to stop the next share you start.
 
 If you start a share at 10:17:43 AM, and set the timer to stop at 11:30 AM, the timer will stop at 11:30:00 (seconds are rounded off)
 
-![auto-stop timer finished](https://user-images.githubusercontent.com/156128/33581361-734aac0a-d905-11e7-9374-d8f57dfa5f97.png)
-
 ### Auto-stopping when only one download is allowed
 
 When the timer runs out, and assuming no-one has yet downloaded the share already and you had configured OnionShare to 'stop automatically after the first share' (the default mode), the running share will stop at that time.
@@ -22,7 +20,9 @@ If a user downloads the share before the timer runs out, the share will still st
 
 ### Auto-stopping when multiple downloads are allowed
 
-If you have configured OnionShare to '*not* close automatically after the first share', then even if the share has been downloaded, the share will stay open until the timer runs out before stopping.
+If you have configured OnionShare to '*not* close automatically after the first share', then the share will stay open, and only stop once the timer runs out, even if the share has been downloaded during that time window.
+
+![auto-stop timer finished](https://user-images.githubusercontent.com/156128/33581361-734aac0a-d905-11e7-9374-d8f57dfa5f97.png)
 
 ### Auto-stopping when a download is still in progress
 
