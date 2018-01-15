@@ -1,0 +1,34 @@
+OnionShare 1.2 ships with a new feature called the 'auto-stop timer'.
+
+This feature is present in the main window of the app, as a checkbox which can be enabled before you start a share.
+
+### Setting the auto-stop timer
+
+When you enable the auto-stop timer, a date/time picker appears on the screen, defaulting to 5 minutes from the current time.
+
+![auto-stop timer date time picker](https://user-images.githubusercontent.com/156128/33498190-52498742-d685-11e7-8efb-66637af06de2.png)
+
+You can use this timer to set a date or time to stop the next share you start.
+
+If you start a share at 10:17:43 AM, and set the timer to stop at 11:30 AM, the timer will stop at 11:30:00 (seconds are rounded off)
+
+![auto-stop timer finished](https://user-images.githubusercontent.com/156128/33581361-734aac0a-d905-11e7-9374-d8f57dfa5f97.png)
+
+### Auto-stopping when only one download is allowed
+
+When the timer runs out, and assuming no-one has yet downloaded the share already and you had configured OnionShare to 'stop automatically after the first share' (the default mode), the running share will stop at that time.
+
+If a user downloads the share before the timer runs out, the share will still stop because of the 'stop automatically after the first share' setting taking precedence over the timer.
+
+### Auto-stopping when multiple downloads are allowed
+
+If you have configured OnionShare to '*not* close automatically after the first share', then even if the share has been downloaded, the share will stay open until the timer runs out before stopping.
+
+### Auto-stopping when a download is still in progress
+
+If you are sharing large files, and one or more downloads are in progress when the timer runs out, the share will temporarily ignore the timer, and stay open until the user has finished downloading the share, then it will stop immediately afterward.
+
+During this extended window, a message appears in the status bar 'Waiting for download to finish before auto-stopping'.
+
+![Waiting for download to finish before auto-stopping](https://user-images.githubusercontent.com/156128/33581186-b63fff2a-d904-11e7-8cdd-ac6a7e407b8a.png)
+
