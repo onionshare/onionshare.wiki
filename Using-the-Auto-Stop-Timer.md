@@ -35,4 +35,6 @@ During this extended window, a message appears in the status bar 'Waiting for do
 
 ### Using the auto-stop timer from the command-line
 
-You can set the timer with the argument ```--shutdown-timeout N```, where N is a number in seconds. For example, ```--shutdown-timeout 3600``` will automatically stop the share in 1 hour.
+You can set the timer with the argument ```--shutdown-timeout N```, where N is a number in seconds. 
+
+For example, ```--shutdown-timeout 3600``` will automatically stop the share in 1 hour.
