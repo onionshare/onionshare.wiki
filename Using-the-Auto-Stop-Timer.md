@@ -20,7 +20,7 @@ If a user downloads the share before the timer runs out, the share will still st
 
 ### Auto-stopping when multiple downloads are allowed
 
-If you have configured OnionShare to '*not* close automatically after the first share', then the share will stay open, and only stop once the timer runs out, even if the share has been downloaded during that time window.
+If you have configured OnionShare to *not* 'stop sharing after first download', then the share will stay open, and only stop once the timer runs out, even if the share has been downloaded during that time window.
 
 ![auto-stop timer finished](https://user-images.githubusercontent.com/156128/33581361-734aac0a-d905-11e7-9374-d8f57dfa5f97.png)
 
