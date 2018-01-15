@@ -14,7 +14,7 @@ If you start a share at 10:17:43 AM, and set the timer to stop at 11:30 AM, the 
 
 ### Auto-stopping when only one download is allowed
 
-When the timer runs out, and assuming no-one has yet downloaded the share already and you had configured OnionShare to 'stop automatically after the first share' (the default mode), the running share will stop at that time.
+When the timer runs out, and assuming no-one has yet downloaded the share already, and you had configured OnionShare to ['stop automatically after the first share'](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare#stop-sharing-after-first-download) (the default mode), the running share will stop at that time.
 
 If a user downloads the share before the timer runs out, the share will still stop because of the 'stop automatically after the first share' setting taking precedence over the timer.
 
