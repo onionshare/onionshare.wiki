@@ -32,3 +32,7 @@ During this extended window, a message appears in the status bar 'Waiting for do
 
 ![Waiting for download to finish before auto-stopping](https://user-images.githubusercontent.com/156128/33581186-b63fff2a-d904-11e7-8cdd-ac6a7e407b8a.png)
 
+
+### Using the auto-stop timer from the command-line
+
+You can set the timer with the argument ```--shutdown-timeout N```, where N is a number in seconds. For example, ```--shutdown-timeout 3600``` will automatically stop the share in 1 hour.
