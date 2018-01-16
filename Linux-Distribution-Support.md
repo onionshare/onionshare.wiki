@@ -18,7 +18,7 @@ apt install -t jessie-backports tor python3-stem
 
 So in Jessie with jessie-backports, you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
 
-As an alternative to jessie-backports, you can obtain a newer version of Tor from Tor Project's own Debian repository, and fetch stem via pip (if you have python-pip3 installed):
+As an alternative to jessie-backports, you can obtain a newer version of Tor from Tor Project's own Debian repository, and fetch stem via pip (if you have python3-pip installed):
 
 ```
 echo "deb http://deb.torproject.org/torproject.org jessie main" | sudo tee -a /etc/apt/sources.list.d/torproject.list
@@ -50,6 +50,6 @@ echo "deb http://deb.torproject.org/torproject.org trusty main" | sudo tee -a /e
 gpg --keyserver keys.gnupg.net --recv A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89
 gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
 sudo apt-get update
-sudo apt-get install -y tor python-pip3
+sudo apt-get install -y tor python3-pip
 sudo pip3 install stem
 ```
