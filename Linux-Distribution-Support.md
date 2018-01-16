@@ -54,4 +54,4 @@ sudo apt-get install -y tor python3-pip
 sudo pip3 install stem stdeb
 ```
 
-Now you should proceed per the Linux section of the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md), but don't worry about installing ```python3-stem``` or ```python3-stdeb``` (because you fetched a newer version via pip3 above)
+Now you should proceed per the Linux section of the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md), but don't worry about installing ```python3-stem``` or ```python3-stdeb``` (because you fetched a newer version via pip3 above). If you intend on making a .deb package, you *will* have to install python3-stem to satisfy the hard-coded dependency, but your system should still use the newer stem installed via pip3 anyway.
