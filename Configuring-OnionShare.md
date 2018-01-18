@@ -59,7 +59,14 @@ Several options exist for obtaining a Tor connection:
 
 For more information on the other options available, please visit [this page](Connecting-to-Tor).
 
-# FAQ
+## Bridge support
+
+As of OnionShare 1.2, bridges and obfs4 Pluggable Transports are supported and can be configured through the Settings screen.
+
+[Read more about configuring Bridges in OnionShare.](https://github.com/micahflee/onionshare/wiki/Using-Bridges)
+
+
+# Settings FAQ
 
 ## Why Can't I Click the Settings Icon?
 
