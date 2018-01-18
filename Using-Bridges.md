@@ -30,4 +30,4 @@ If you supply bridges in an invalid format, they will simply be ignored. If none
 
 ## What about other Pluggable Transports?
 
-OnionShare only supports obfs4 right now. If you need other Pluggable Transports or a more robust bridge system, consider configuring your Tor Browser to use bridges, and then configure OnionShare to use Tor Browser as the connection method instead of 'bundled' mode.
+OnionShare only supports obfs4 right now. If you need other Pluggable Transports or a more robust bridge system, consider configuring your Tor Browser to use bridges, and then [configure OnionShare to use Tor Browser as the connection method](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor#attempt-automatic-configuration-with-tor-browser) instead of 'bundled' mode.
