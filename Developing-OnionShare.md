@@ -92,6 +92,15 @@ common.log('OnionShareGui', 'start_server', 'I ran here')
 
 This can be useful when learning the chain of events that occur when using the application or the value of certain variables before and after they are manipulated.
 
+
+## Debugging on Windows
+
+If you want to obtain debug output from the onionshare-gui.exe on Windows, you will need to edit install\pyinstaller.spec and change ```console=False``` to ```console=True```
+
+Then rebuild the exe with install\build_exe.bat (you may need to comment out the signtool commands in the build_exe.bat as well as the onionshare.nsi files, as per the BUILD.md instructions).
+
+After this, you can run ```onionshare-gui.exe --debug``` from a cmd.exe to obtain debug output of the running GUI process.
+
 ## Writing tests
 
 OnionShare is in the process of implementing QtTest/unittest (for GUI tests), and pytest for actually running these as well as CLI tests.
