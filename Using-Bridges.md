@@ -10,7 +10,7 @@ Choose this option to use the built-in obfs4 Pluggable Transports. These are the
 
 Instead of using obfs4 Pluggable Transports, you can supply your own list of 'normal' bridges, one per line.
 
-You can obtain such bridges from Tor's [https://bridges.torproject.org](BridgeDB).
+You can obtain such bridges from Tor's [BridgeDB](https://bridges.torproject.org).
 
 Note that you cannot set other obfs4 bridges or those of other PluggableTransports, in the 'custom bridges' text box. This is purely for 'normal' bridges like the ones you can copy-paste from BridgeDB.
 
