@@ -1,4 +1,4 @@
-OnionShare supports two types of bridge mode (when using Bundled mode) as of version 1.2. This can be configured in the Settings screen.
+OnionShare supports two types of bridge mode (when using Bundled mode) as of version 1.2. This can be configured in the [Settings screen](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare).
 
 You don't need to use Bridges if your Tor connection is already working. If you want to learn more about Tor Bridges and Pluggable Transports, [please visit the Tor documentation](https://www.torproject.org/docs/bridges.html.en).
 
