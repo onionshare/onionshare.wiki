@@ -4,7 +4,7 @@ You don't need to use Bridges if your Tor connection is already working. If you 
 
 # Use obfs4 pluggable transports
 
-Choose this option to use the built-in obfs4 Pluggable Transports. These are the same obfs4 transports that come with Tor Browser. There is no further configuration required if you select this option.
+Choose this option to use the built-in obfs4 Pluggable Transports. These are the same obfs4 transports that come shipped with Tor Browser. There is no further configuration required if you select this option.
 
 # Use custom bridges (non-pluggable transports)
 
@@ -12,11 +12,17 @@ Instead of using obfs4 Pluggable Transports, you can supply your own list of 'no
 
 You can obtain such bridges from Tor's [https://bridges.torproject.org](BridgeDB).
 
+Note that you cannot set other obfs4 bridges or those of other PluggableTransports, in the 'custom bridges' text box. This is purely for 'normal' bridges like the ones you can copy-paste from BridgeDB.
+
 # Caveats to be aware of when configuring bridges
 
 ## Using bridges might be less reliable
 
-If you find that OnionShare is unable to connect to Tor at all, or takes too long, when using Bridges, this is unlikely to be a bug in OnionShare. Using bridges can be slow, and sometimes quite unreliable if pre-supplied bridges are not operating properly.
+If you find that OnionShare is unable to connect to Tor at all, or takes too long, when using Bridges, this is unlikely to be a bug in OnionShare. 
+
+Using bridges can be slow, and sometimes quite unreliable if pre-supplied bridges are not operating properly.
+
+If you can't connect using Bridges, it is unlikely that the OnionShare developers will be able to fix this for you.
 
 ## Invalid bridge syntax
 
