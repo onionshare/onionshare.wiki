@@ -106,3 +106,7 @@ sudo usermod -a -G debian-tor username
 Reboot your computer. After it boots up again, open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using socket file", and set the socket file to be `/var/run/tor/control`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-linux.png)
+
+# Using Bridges
+
+If you need to use Bridges to connect to Tor, please see [this section](https://github.com/micahflee/onionshare/wiki/Using-Bridges)
