@@ -4,14 +4,14 @@ This is a planning document for developers to provide some structure to making m
  * [New Tor security release/other security issue](#new-tor-security-release-contains-security-fixes-that-affect-v2-onion-services-or-other-onionshare-security-issue)
    * [Action](#action)
    * [Timeframe](#timeframe)
- * (General bug fixes, new Tor stable release if available, and minor features)[#general-bug-fixes-new-tor-stable-release-if-available-and-minor-features]
+ * [General bug fixes, new Tor stable release if available, and minor features](#general-bug-fixes-new-tor-stable-release-if-available-and-minor-features)
    * [Action](#action-1)
    * [Timeframe](#timeframe-1)
- * (Major new features)[#major-new-features]
+ * [Major new features](#major-new-features)
    * [Action](#action-2)
    * [Timeframe](#timeframe-2)
- * (Announcement channels)[#announcement-channels]
- * (Security issues)[#security-issues]
+ * [Announcement channels](#announcement-channels)
+ * [Security issues](#security-issues)
 
 # Release frequency/scenarios
 
