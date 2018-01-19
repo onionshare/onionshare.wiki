@@ -43,3 +43,38 @@ You can now [open a pull request](https://help.github.com/articles/creating-a-pu
 Or, if you didn't fork, please provide a patch in the issue queue.
 
 Thanks for helping translate OnionShare!
+
+## Checking Translations
+
+If you have cloned a copy of the repository, you can run this command to check your language's translation for any disused or untranslated strings:
+
+```
+python3 install/check_lacked_trans.py -l XX
+```
+
+.. where XX is the language code of your language, e.g 'fr' for French. It needs to correspond to the XX.json file found in share/locale/.
+
+The output will look something like this:
+
+```
+fr disused cant_connect_ctrlport
+fr disused connecting_ctrlport
+fr disused error_tails_invalid_port
+fr disused error_tails_unknown_root
+fr disused gui_downloads
+fr disused help_tails_port
+fr disused wait_for_hs
+fr disused wait_for_hs_nope
+fr disused wait_for_hs_trying
+fr disused wait_for_hs_yup
+fr lacked close_on_timeout
+fr lacked config_onion_service
+fr lacked connecting_to_tor
+fr lacked error_ephemeral_not_supported
+fr lacked error_rate_limit
+fr lacked error_stealth_not_supported
+fr lacked error_tor_protocol_error
+fr lacked give_this_url_stealth
+fr lacked gui_canceled
+fr lacked gui_copied_hidservauth
+```
