@@ -79,4 +79,4 @@ fr lacked gui_canceled
 fr lacked gui_copied_hidservauth
 ```
 
-You can omit the -l flag to see the disused/lacked translations in *all* supported languages.
+You can omit the ```-l``` flag to see the disused/lacked translations in *all* supported languages.
