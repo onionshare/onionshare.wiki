@@ -52,7 +52,7 @@ If you have cloned a copy of the repository, you can run this command to check y
 python3 install/check_lacked_trans.py -l XX
 ```
 
-.. where XX is the language code of your language, e.g 'fr' for French. It needs to correspond to the XX.json file found in share/locale/.
+.. where `XX` is the language code of your language, e.g 'fr' for French. It needs to correspond to the `XX.json` file found in `share/locale/`.
 
 The output will look something like this:
 
