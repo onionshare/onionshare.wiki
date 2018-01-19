@@ -8,7 +8,9 @@ This is a planning document for developers to provide some structure to making m
 
 Make a new release containing updated Tor, and only other minor bug fixes already in the master branch (or, make a new branch from the last tagged release *just* for the new Tor (no other fixes), release, and merge that branch into master branch
 
-### Timeframe: ~ 72 hours
+### Timeframe
+
+~ 72 hours
 
 ## General bug fixes, new Tor stable release if available, and minor features
 
@@ -16,7 +18,9 @@ Make a new release containing updated Tor, and only other minor bug fixes alread
 
 Make a new release as a point release e.g 1.2.1, 1.2.2, etc
 
-### Timeframe: Review once a month
+### Timeframe
+
+Review once a month
 
 ## Major new features
 
@@ -24,7 +28,9 @@ Make a new release as a point release e.g 1.2.1, 1.2.2, etc
 
 Make a new major release e.g 1.3, 1.4. 'General' point releases from this point on (see above) use the new major release version going forward e.g 1.3.1, 1.3.2
 
-### Timeframe: Review every three months
+### Timeframe
+
+Review every three months
 
 
 # Announcement channels
