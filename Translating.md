@@ -44,7 +44,7 @@ Or, if you didn't fork, please provide a patch in the issue queue.
 
 Thanks for helping translate OnionShare!
 
-## Checking Translations
+## Checking the status of translations
 
 If you have cloned a copy of the repository, you can run this command to check your language's translation for any disused or untranslated strings:
 
@@ -78,3 +78,5 @@ fr lacked give_this_url_stealth
 fr lacked gui_canceled
 fr lacked gui_copied_hidservauth
 ```
+
+You can omit the -l flag to see the disused/lacked translations in *all* supported languages.
