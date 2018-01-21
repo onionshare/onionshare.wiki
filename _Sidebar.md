@@ -1,22 +1,22 @@
-## [Home](/wiki)
+### [Home](/wiki)
 
-## Installation help
-###  [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support)
+### Installation help
+####  [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support)
 
-## User Guide
-###  [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
-###  [Configuring OnionShare](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
-###  [Using the Auto-stop Timer](https://github.com/micahflee/onionshare/wiki/Using-the-Auto-Stop-Timer)
-###  [Getting Help](https://github.com/micahflee/onionshare/wiki/Getting-Help)
-###  [Security Design](https://github.com/micahflee/onionshare/wiki/Security-Design)
+### User Guide
+####  [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
+####  [Configuring OnionShare](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
+####  [Using the Auto-stop Timer](https://github.com/micahflee/onionshare/wiki/Using-the-Auto-Stop-Timer)
+####  [Getting Help](https://github.com/micahflee/onionshare/wiki/Getting-Help)
+####  [Security Design](https://github.com/micahflee/onionshare/wiki/Security-Design)
 
-## Advanced User Guide
-###  [Using a Persistent URL](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL)
-###  [Using Bridges](https://github.com/micahflee/onionshare/wiki/Using-Bridges)
-###  [Using Stealth mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services)
-###  [Using the Command Line](https://github.com/micahflee/onionshare/wiki/Using-the-Command-Line)
+### Advanced User Guide
+####  [Using a Persistent URL](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL)
+####  [Using Bridges](https://github.com/micahflee/onionshare/wiki/Using-Bridges)
+####  [Using Stealth mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services)
+####  [Using the Command Line](https://github.com/micahflee/onionshare/wiki/Using-the-Command-Line)
 
-## Development docs
-###  [Developing Onionshare](https://github.com/micahflee/onionshare/wiki/Developing-OnionShare)
-###  [Translating](https://github.com/micahflee/onionshare/wiki/Translating)
-###  [Release Process](https://github.com/micahflee/onionshare/wiki/Release-Process)
+### Development docs
+####  [Developing Onionshare](https://github.com/micahflee/onionshare/wiki/Developing-OnionShare)
+####  [Translating](https://github.com/micahflee/onionshare/wiki/Translating)
+####  [Release Process](https://github.com/micahflee/onionshare/wiki/Release-Process)
