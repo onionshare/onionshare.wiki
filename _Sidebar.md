@@ -1,4 +1,4 @@
-### [Home](/wiki)
+### [Home](https://github.com/micahflee/onionshare/wiki)
 
 ### Installation help
 ####  [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support)
