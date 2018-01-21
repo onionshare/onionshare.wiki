@@ -1,6 +1,7 @@
 ### [Home](https://github.com/micahflee/onionshare/wiki)
 
 ### Installation help
+####  [How do I install Onionshare?](https://github.com/micahflee/onionshare/wiki/How-Do-I-Install-Onionshare)
 ####  [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support)
 
 ### User Guide
