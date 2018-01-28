@@ -55,3 +55,7 @@ sudo pip3 install stem stdeb
 ```
 
 Now you should proceed per the Linux section of the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md), but don't worry about installing ```python3-stem``` or ```python3-stdeb``` (because you fetched a newer version via pip3 above). If you intend on making a .deb package, you *will* have to install python3-stem to satisfy the hard-coded dependency, but your system should still use the newer stem installed via pip3 anyway.
+
+## Other Linux (RHEL etc)
+
+If you find that certain packages mentioned in the BUILD.md are not present in your repositories (e.g the various Python modules such as flask, stem etc) you should try to install them via pip (assuming you can get Python’s pip installed). You can try pip -r install install/requirements.txt same as macOS.
