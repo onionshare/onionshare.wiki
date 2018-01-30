@@ -1,3 +1,8 @@
+## Developer and designing mailing list
+
+OnionShare has a mailing list for developers and and designers to discuss the project. You can subscribe here:
+https://lists.riseup.net/www/subscribe/onionshare-dev
+
 ## Getting started
 
 To get started developing for OnionShare, you should clone this repo, and then consult the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md) page. That page contains the technical instructions and commands necessary to install dependencies, depending on your platform.
