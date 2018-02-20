@@ -80,3 +80,15 @@ fr lacked gui_copied_hidservauth
 ```
 
 You can omit the ```-l``` flag to see the disused/lacked translations in *all* supported languages.
+
+## Translate the .desktop file
+You can also translate the `install/onionshare.desktop` file.
+
+E.g. duplicate the line that begins with `Comment=`. Add the language code to the new line so it becomes `Comment[lang]=` (lang should be your language). You can see what language codes are being used for translation by looking at the `share/locale/*.json` filenames.
+
+```
+Comment=Original string
+Comment[da]=Danish translation of the original string
+```
+
+Do the same for other lines that needs translations.
