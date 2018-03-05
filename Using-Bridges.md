@@ -6,13 +6,17 @@ You don't need to use Bridges if your Tor connection is already working. If you 
 
 Choose this option to use the built-in obfs4 Pluggable Transports. These are the same obfs4 transports that come shipped with Tor Browser. There is no further configuration required if you select this option.
 
+# Use meek_lite (Amazon or Azure) pluggable transports.
+
+OnionShare 1.3 supports meek_lite bridges for Linux. A future version will support meek_lite for macOS or Windows.
+
 # Use custom bridges (non-pluggable transports)
 
 Instead of using obfs4 Pluggable Transports, you can supply your own list of 'normal' bridges, one per line.
 
 You can obtain such bridges from Tor's [BridgeDB](https://bridges.torproject.org).
 
-Note that you cannot set other obfs4 bridges or those of other PluggableTransports, in the 'custom bridges' text box. This is purely for 'normal' bridges like the ones you can copy-paste from BridgeDB.
+You can set custom obfs4 bridges or meek_lite (Linux only) PluggableTransports, in the 'custom bridges' text box. You can of course also use 'normal' traditional bridges (not pluggable transports).
 
 # Caveats to be aware of when configuring bridges
 
