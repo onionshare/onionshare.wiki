@@ -64,7 +64,7 @@ Add additional repositories "obfs4" and "network". The obfs4-obfs4proxy .rpm doe
 
 ```
 sudo zypper addrepo --check --refresh --name "obfs4" http://download.opensuse.org/repositories/home:/hayyan71/openSUSE_Leap_15.0/
-sudo zypper addrepo --check --refresh --name "network "http://download.opensuse.org/repositories/network/openSUSE_Leap_15.0/
+sudo zypper addrepo --check --refresh --name "network" http://download.opensuse.org/repositories/network/openSUSE_Leap_15.0/
 ```
 
 Install dependencies through GUI (System, Yast; Install/Remove Software) or command line (zypper). Accept (automatic) installation of additional dependencies, if any.
