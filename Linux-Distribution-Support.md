@@ -56,6 +56,66 @@ sudo pip3 install stem stdeb
 
 Now you should proceed per the Linux section of the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md), but don't worry about installing ```python3-stem``` or ```python3-stdeb``` (because you fetched a newer version via pip3 above). If you intend on making a .deb package, you *will* have to install python3-stem to satisfy the hard-coded dependency, but your system should still use the newer stem installed via pip3 anyway.
 
+## OpenSuSE Leap 15.0
+
+Open a (non-root) terminal window (xterm, kconsole, yakuake) or virtual console (Alt-Ctrl-Fx)
+
+Add additional repositories "obfs4" and "network". The obfs4-obfs4proxy .rpm does not exist in the main SuSE Leap 15.0 repositories. Adding the network repository is optional but recommended as standard SuSE repositories generally contain an older Tor version.
+
+```
+sudo zypper addrepo --check --refresh --name "obfs4" http://download.opensuse.org/repositories/home:/hayyan71/openSUSE_Leap_15.0/
+sudo zypper addrepo --check --refresh --name "network "http://download.opensuse.org/repositories/network/openSUSE_Leap_15.0/
+```
+
+Install dependencies through GUI (System, Yast; Install/Remove Software) or command line (zypper). Accept (automatic) installation of additional dependencies, if any.
+
+```
+sudo zypper install git python3-pip python3-Flask python3-qt5 python3-nautilus python3-pytest network:tor obfs4:obfs4-obfs4proxy
+```
+
+Install required Python 3 modules not available through SuSE .rpm repositories
+
+```
+sudo pip3 install stem
+```
+
+Optional: for building/installing the Onionshare .rpm
+
+```
+sudo zypper install rpm-build
+```
+
+Clone Onionshare git repo from Github
+
+As a normal user (not root): cd ~/(your preferred app/git directory)
+
+```
+git clone https://github.com/micahflee/onionshare.git
+cd onionshare
+```
+
+Optional: build and install Onionshare rpm
+
+```
+rm dist/onionshare-*.rpm
+./install/build_rpm.sh
+sudo rpm -ivf --nodeps --force dist/onionshare-*.rpm
+```
+
+Execute onionshare-gui:
+
+Without rpm building/installation:
+
+```
+./dev_scripts/onionshare-gui &
+```
+
+With rpm building/installation: 
+
+```
+onionshare-gui &
+```
+
 ## Other Linux (RHEL etc)
 
 If you find that certain packages mentioned in the BUILD.md are not present in your repositories (e.g the various Python modules such as flask, stem etc) you should try to install them via pip (assuming you can get Python’s pip installed). You can try pip -r install install/requirements.txt same as macOS.
