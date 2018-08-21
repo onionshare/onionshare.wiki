@@ -8,7 +8,7 @@ Locale files (including the default English) are stored in JSON files within the
 
 Clone this repository with Git (or even better, [fork the repository](https://help.github.com/articles/fork-a-repo/) so that you can send a pull request later)
 
-### Step 2. Pick or create your locale
+### Step 2 - Pick or create your locale
 
 The locale files are located in `share/locale/` within the codebase. Each file is represented by its language code and the extension `.json`.
 
@@ -16,7 +16,7 @@ For example, to edit the French locale, open the file `fr.json`.
 
 If your language is not in the list of files, just create a new file. You may want to copy the `en.json` so you have a full list of keys with which to replace the translations for (see the next step).
 
-### Step 3. Update strings
+### Step 3 - Update strings
 
 You can now update or add new strings for keys in the json file.
 
@@ -34,7 +34,7 @@ If the key doesn't exist in your language's json file, then you should create it
 
 You must not add two entries with the same key name (instead update the existing entry).
 
-### Step 4. Contribute your change!
+### Step 4 - Contribute your change!
 
 Make a pull request or send a patch
 
