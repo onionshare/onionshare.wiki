@@ -4,7 +4,7 @@ Locale files (including the default English) are stored in JSON files within the
 
 ## How to add or improve translations
 
-### Step 1 - clone or fork
+### Step 1 - Clone or fork
 
 Clone this repository with Git (or even better, [fork the repository](https://help.github.com/articles/fork-a-repo/) so that you can send a pull request later)
 
