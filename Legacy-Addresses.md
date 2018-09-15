@@ -1,0 +1,1 @@
+Placeholder for documentation on legacy (v2) onion addresses vs the new (v3 / prop224) addresses.
