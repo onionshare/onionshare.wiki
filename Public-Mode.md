@@ -15,3 +15,7 @@ This can be a problem if your share was *meant* to be known by many people. For 
 Without public mode, an attacker could then deliberately try false slugs in order to cause a Denial of Service and shutdown your public share.
 
 If you want your share to be public and not capable of being shut down by incorrect guesses of the slug, or you just don't want to have to use a slug at all, then you should enable Public Mode.
+
+## Things you should know
+
+Enabling Public Mode will remove the slug for both the 'Share' and 'Receive' mode.
