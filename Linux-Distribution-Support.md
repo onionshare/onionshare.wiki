@@ -1,10 +1,18 @@
 OnionShare uses ephemeral onion services, which requires **tor 0.2.7.1** and **python3-stem 1.4.0**. To use the stealth onion service feature, OnionShare requires **tor 0.2.9.1** and **python3-stem 1.5.0**.
 
+Also, as of version 2.0, OnionShare depends on python3-sha3 (also known as pysha3) in order to support [next-gen onion addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses).
+
 But older Linux distributions don't always have new enough packages. Here's how OnionShare is currently supported.
+
+## Debian 10 (Buster)
+
+Buster comes with **tor 0.3.3.9**, **python3-stem 1.6.0**, and **python3-sha3 1.0.2-2+b1**, so OnionShare should be fully supported.
 
 ## Debian 9 (Stretch)
 
-Stretch comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
+Stretch comes with **tor 0.2.9.9**, **python3-stem 1.5.3**, so OnionShare is almost fully supported.
+
+If you want to use next-gen .onion addresses in OnionShare 2.0, you will need to also run `pip3 install pysha3`, and use the [TorProject's deb.torproject.org Apt repository](https://www.torproject.org/docs/debian.html.en#ubuntu).
 
 ## Debian 8 (Jessie)
 
@@ -28,6 +36,8 @@ sudo apt-get update
 sudo apt-get install -y tor python3-pip
 sudo pip3 install stem
 ```
+
+For OnionShare 2.0 and next-gen (v3) .onion addresses, you will also need to `pip3 install pysha3`.
 
 ## Ubuntu 17.04 (Zesty)
 
