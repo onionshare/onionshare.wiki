@@ -6,7 +6,7 @@ But older Linux distributions don't always have new enough packages. Here's how 
 
 ## Debian 10 (Buster)
 
-Buster comes with **tor 0.3.3.9**, **python3-stem 1.6.0**, and **python3-sha3 1.0.2-2+b1**, so OnionShare should be fully supported.
+Buster comes with **tor 0.3.3.9**, **python3-stem 1.6.0**, and **python3-sha3 1.0.2**, so OnionShare should be fully supported.
 
 ## Debian 9 (Stretch)
 
