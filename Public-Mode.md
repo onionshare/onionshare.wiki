@@ -1,0 +1,1 @@
+Placeholder for documenting the Public Mode feature available in OnionShare 2.0
