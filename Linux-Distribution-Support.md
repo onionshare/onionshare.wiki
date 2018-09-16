@@ -19,7 +19,7 @@ If you want to use next-gen .onion addresses in OnionShare 2.0, you will need to
 Jessie comes with **tor 0.2.5.12** and **python3-stem 1.2.2** -- both are too old for OnionShare to work. However, the jessie-backports repository comes with **tor 0.2.9.9** and **python3-stem 1.4.1b**. Here's how you add jessie-backports and install tor and python3-stem from it (as root):
 
 ```sh
-echo deb http://ftp.debian.org/debian jessie-backports main >> /etc/apt/sources.list
+echo "deb http://ftp.debian.org/debian jessie-backports main" >> /etc/apt/sources.list
 apt update
 apt install -t jessie-backports tor python3-stem
 ```
