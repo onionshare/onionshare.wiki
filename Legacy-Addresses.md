@@ -24,6 +24,6 @@ You can also check the box 'Use legacy addresses' to force the legacy mode if fo
 
 At the time of writing, the next-gen .onion service is not stable when used in conjunction with [Persistent mode](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL) (re-usable addresses).
 
-Also, [Stealth Mode]((https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services) is not yet supported with next-gen addresses.
+Also, [Stealth Mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services) is not yet supported with next-gen addresses.
 
 For this reason, if you choose to use Persistent or Stealth Mode, you implicitly force Legacy mode on, and that cannot be turned off until both Persistent and Stealth mode are disabled.
