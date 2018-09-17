@@ -6,17 +6,17 @@ But older Linux distributions don't always have new enough packages. Here's how 
 
 ## Debian 10 (Buster)
 
-Buster comes with **tor 0.3.3.9**, **python3-stem 1.6.0**, and **python3-sha3 1.0.2**, so OnionShare should be fully supported.
+Comes with **tor 0.3.3.9**, **python3-stem 1.6.0**, and **python3-sha3 1.0.2**, so OnionShare should be fully supported.
 
 ## Debian 9 (Stretch)
 
-Stretch comes with **tor 0.2.9.9**, **python3-stem 1.5.3**, so OnionShare is almost fully supported.
+Comes with **tor 0.2.9.9**, **python3-stem 1.5.3**, so OnionShare is almost fully supported.
 
 If you want to use next-gen .onion addresses in OnionShare 2.0, you will need to also run `pip3 install pysha3`, and use the [TorProject's deb.torproject.org Apt repository](https://www.torproject.org/docs/debian.html.en#ubuntu).
 
 ## Debian 8 (Jessie)
 
-Jessie comes with **tor 0.2.5.12** and **python3-stem 1.2.2** -- both are too old for OnionShare to work. However, the jessie-backports repository comes with **tor 0.2.9.9** and **python3-stem 1.4.1b**. Here's how you add jessie-backports and install tor and python3-stem from it (as root):
+Comes with **tor 0.2.5.12** and **python3-stem 1.2.2** -- both are too old for OnionShare to work. However, the jessie-backports repository comes with **tor 0.2.9.9** and **python3-stem 1.4.1b**. Here's how you add jessie-backports and install tor and python3-stem from it (as root):
 
 ```sh
 echo "deb http://ftp.debian.org/debian jessie-backports main" >> /etc/apt/sources.list.d/backports.list
@@ -26,7 +26,7 @@ apt install -t jessie-backports tor python3-stem
 
 So in Jessie with jessie-backports, you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
 
-As an alternative to jessie-backports, you can obtain a newer version of Tor from Tor Project's own Debian repository, and fetch stem via pip (if you have python3-pip installed):
+As an alternative to jessie-backports, you can obtain a newer version of Tor from Tor Project's own Debian repository, and fetch Stem via pip (if you have python3-pip installed):
 
 ```
 echo "deb http://deb.torproject.org/torproject.org jessie main" | sudo tee -a /etc/apt/sources.list.d/torproject.list
@@ -41,15 +41,15 @@ For OnionShare 2.0 and next-gen (v3) .onion addresses, you will also need to `pi
 
 ## Ubuntu 17.04 (Zesty)
 
-Zesty comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
+Comes with **tor 0.2.9.9** and **python3-stem 1.5.3**, so OnionShare is fully supported.
 
 ## Ubuntu 16.10 (Yakkety)
 
-Yakkety comes with **tor 0.2.8.8** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+Comes with **tor 0.2.8.8** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
 
 ## Ubuntu 16.04 LTS (Xenial)
 
-Xenial comes with **tor 0.2.7.6** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+Comes with **tor 0.2.7.6** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
 
 ## Ubuntu 14.04 LTS (Trusty)
 
@@ -68,16 +68,16 @@ Now you should proceed per the Linux section of the [BUILD.md](https://github.co
 
 ## OpenSuSE Leap 15.0
 
-Open a (non-root) terminal window (xterm, kconsole, yakuake) or virtual console (Alt-Ctrl-Fx)
+Open a (non-root) terminal window (XTerm, Konsole, Yakuake) or virtual console (Alt+Ctrl+Fx)
 
-Add additional repositories "obfs4" and "network". The obfs4-obfs4proxy .rpm does not exist in the main SuSE Leap 15.0 repositories. Adding the network repository is optional but recommended as standard SuSE repositories generally contain an older Tor version.
+Add additional repositories "obfs4" and "network". The obfs4-obfs4proxy .rpm does not exist in the main SUSE Leap 15.0 repositories. Adding the network repository is optional but recommended as standard SUSE repositories generally contain an older Tor version.
 
 ```
 sudo zypper addrepo --check --refresh --name "obfs4" http://download.opensuse.org/repositories/home:/hayyan71/openSUSE_Leap_15.0/
 sudo zypper addrepo --check --refresh --name "network" http://download.opensuse.org/repositories/network/openSUSE_Leap_15.0/
 ```
 
-Install dependencies through GUI (System, Yast; Install/Remove Software) or command line (zypper). Accept (automatic) installation of additional dependencies, if any.
+Install dependencies through GUI (System, YaST; Install/Remove Software) or command line (Zypper). Accept (automatic) installation of additional dependencies, if any.
 
 ```
 sudo zypper install git python3-pip python3-Flask python3-qt5 python3-nautilus python3-pytest network:tor obfs4:obfs4-obfs4proxy
@@ -89,22 +89,22 @@ Install required Python 3 modules not available through SuSE .rpm repositories
 sudo pip3 install stem
 ```
 
-Optional: for building/installing the Onionshare .rpm
+Optional: For building/installing the Onionshare .rpm
 
 ```
 sudo zypper install rpm-build
 ```
 
-Clone Onionshare git repo from Github
+Clone the OnionShare Git repo from Github
 
-As a normal user (not root): cd ~/(your preferred app/git directory)
+As a normal user (not root): cd ~/(your preferred app/Git directory)
 
 ```
 git clone https://github.com/micahflee/onionshare.git
 cd onionshare
 ```
 
-Optional: build and install Onionshare rpm
+Optional: Build and install OnionShare RPM
 
 ```
 rm dist/onionshare-*.rpm
@@ -114,13 +114,13 @@ sudo rpm -ivf --nodeps --force dist/onionshare-*.rpm
 
 Execute onionshare-gui:
 
-Without rpm building/installation:
+Without RPM building/installation:
 
 ```
 ./dev_scripts/onionshare-gui &
 ```
 
-With rpm building/installation: 
+With RPM building/installation: 
 
 ```
 onionshare-gui &
@@ -128,4 +128,4 @@ onionshare-gui &
 
 ## Other Linux (RHEL etc)
 
-If you find that certain packages mentioned in the BUILD.md are not present in your repositories (e.g the various Python modules such as flask, stem etc) you should try to install them via pip (assuming you can get Python’s pip installed). You can try pip -r install install/requirements.txt same as macOS.
+If you find that certain packages mentioned in the BUILD.md are not present in your repositories (e.g. the various Python modules such as flask, stem etc) you should try to install them via pip (assuming you can get Python’s pip installed). You can try pip -r install install/requirements.txt same as macOS.
