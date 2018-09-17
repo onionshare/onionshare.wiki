@@ -1,6 +1,6 @@
 # OnionShare Settings
 
-You can access Settings by clicking on the 'cog' icon in the bottom right corner of the OnionShare application.
+You can access the settings by clicking on the 'cog' icon in the bottom right corner of the OnionShare program.
 
 Some of the settings are described below.
 
@@ -8,7 +8,7 @@ Some of the settings are described below.
 
 ### Stop Sharing After First Download
 
-If this setting is checked (enabled), then the Onion Hidden Service will stop automatically once the user has started downloading your share for the first time. 
+If this setting is checked (enabled), then the onion service will stop automatically once the user has started downloading your share for the first time. 
 
 If you need to share your file with several users or allow the user to download it more than once in one sitting, you should uncheck (disable) this setting.
 
@@ -28,7 +28,7 @@ This setting is enabled by default.
 
 If this setting is checked, then the next share will save the Onion Service URL (.onion domain name, and the [/slug](https://en.wikipedia.org/wiki/Clean_URL#Slug) that follows). All future shares will re-use this persistent Onion Service URL. 
 
-[See this page](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL) for more information regarding persistent URLs.
+[See this page](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL) for more info regarding persistent URLs.
 
 ## Stealth (Advanced)
 
@@ -44,7 +44,7 @@ This setting is disabled by default.
 
 If this setting is checked, Windows and macOS users will receive notifications when a new version of OnionShare is available. You may also click the 'Check For Updates' button to force a check.
 
-This setting is not shown for Linux users. Instead, Linux users should rely on their package management system (e.g `apt`) to install updates.
+This setting is not shown for Linux users. Instead, Linux users should rely on their package management system (e.g. `apt`) to install updates.
 
 ## How Should Onionshare Connect to Tor?
 
@@ -57,7 +57,7 @@ Several options exist for obtaining a Tor connection:
 
 'Use Tor that is bundled with OnionShare' is usually the easiest and most convenient setting, because it requires no further action from the user to set up.
 
-For more information on the other options available, please visit [this page](Connecting-to-Tor).
+For more info on the other options available, please visit [this page](Connecting-to-Tor).
 
 ## Bridge support
 
@@ -80,9 +80,9 @@ Once you have saved the settings, you can start a new share.
 
 The settings are stored in a JSON file on your computer. When you click 'Save' in the settings dialog, the settings are re-written to the JSON file and OnionShare reloads its settings from that file.
 
-If you have changed the Tor connection method, then clicking Save will also reconnect to Tor.
+If you have changed the Tor connection method, then clicking "Save" will also reconnect to Tor.
 
-The location of the JSON file varies depending on your Operating System:
+The location of the JSON file varies depending on your operating system:
 
 **Linux**
 
@@ -99,4 +99,4 @@ The location of the JSON file varies depending on your Operating System:
 `%APPDATA%` is usually located in `C:\Users\<your user name>\AppData`
 
 
-**NOTE:** You should never have to manually edit the json file directly. This information is provided only for advanced or curious users.
+**NOTE:** You should never have to manually edit the JSON file directly. This information is provided only for advanced and/or curious users.
