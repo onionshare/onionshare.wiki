@@ -53,19 +53,19 @@ tor.exe --service install -options -f "C:\Program Files (x86)\tor-win32\torrc"
 
 You're now running a system Tor in Windows!
 
-Open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using control port", and set the control port host to `127.0.0.1` and the port to `9051`. Under "Tor authentication options" choose "Password" and set the password to your password, in my case `comprised stumble rummage work avenging construct volatile`. Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+Open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using control port", and set the control port host to `127.0.0.1` and the port to `9051`. Under "Tor authentication options" choose "Password" and set the password to your password, in my case `comprised stumble rummage work avenging construct volatile`. Click the "Test Settings" button. If all goes well, you should see successfully connected to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-windows.png)
 
 ## Using a system Tor in Mac OS X
 
-First, install [Homebrew](http://brew.sh/) if you don't already have it. Then, install tor:
+First, install [Homebrew](http://brew.sh/) if you don't already have it. Then, install Tor:
 
 ```sh
 brew install tor
 ```
 
-Now configure tor to allow connections from OnionShare:
+Now configure Tor to allow connections from OnionShare:
 
 ```sh
 mkdir -p /usr/local/var/run/tor
@@ -74,13 +74,13 @@ echo 'SOCKSPort 9050' >> /usr/local/etc/tor/torrc
 echo 'ControlPort unix:"/usr/local/var/run/tor/control.socket"' >> /usr/local/etc/tor/torrc
 ```
 
-And start the system tor service:
+And start the system Tor service:
 
 ```sh
 brew services start tor
 ```
 
-Open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using socket file", and set the socket file to be `/usr/local/var/run/tor/control.socket`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+Open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using socket file", and set the socket file to be `/usr/local/var/run/tor/control.socket`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connected to tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-osx.png)
 
@@ -95,7 +95,7 @@ gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
 sudo apt-get update
 sudo apt-get install -y tor deb.torproject.org-keyring
 ```
-Next, add your user to the group that runs the tor process (in the case of Debian and Ubuntu, `debian-tor`) and configure OnionShare to connect to your system tor's control socket file.
+Next, add your user to the group that runs the Tor process (in the case of Debian and Ubuntu, `debian-tor`) and configure OnionShare to connect to your system Tor's control socket file.
 
 Add your user to the `debian-tor` group by running this command (replace `username` with your actual username):
 
@@ -103,7 +103,7 @@ Add your user to the `debian-tor` group by running this command (replace `userna
 sudo usermod -a -G debian-tor username
 ```
 
-Reboot your computer. After it boots up again, open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using socket file", and set the socket file to be `/var/run/tor/control`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to tor.
+Reboot your computer. After it boots up again, open OnionShare. Click the Settings icon. Under "How should OnionShare connect to Tor?" choose "Connect using socket file", and set the socket file to be `/var/run/tor/control`. Under "Tor authentication options" choose "No authentication, or cookie authentication". Click the "Test Settings" button. If all goes well, you should see successfully connect to Tor.
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/tor-systemtor-linux.png)
 
