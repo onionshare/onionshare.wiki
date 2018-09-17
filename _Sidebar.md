@@ -1,6 +1,6 @@
 ### [Home](https://github.com/micahflee/onionshare/wiki)
 
-### Installation help
+### Installation Help
 ####  [How do I install OnionShare?](https://github.com/micahflee/onionshare/wiki/How-Do-I-Install-Onionshare)
 ####  [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support)
 
@@ -19,7 +19,7 @@
 ####  [Using Stealth mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services)
 ####  [Using the Command Line](https://github.com/micahflee/onionshare/wiki/Using-the-Command-Line)
 
-### Development docs
-####  [Developing Onionshare](https://github.com/micahflee/onionshare/wiki/Developing-OnionShare)
+### Development Docs
+####  [Developing OnionShare](https://github.com/micahflee/onionshare/wiki/Developing-OnionShare)
 ####  [Translating](https://github.com/micahflee/onionshare/wiki/Translating)
 ####  [Release Process](https://github.com/micahflee/onionshare/wiki/Release-Process)
