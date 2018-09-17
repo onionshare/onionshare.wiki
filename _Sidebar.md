@@ -6,7 +6,7 @@
 
 ### User Guide
 ####  [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
-####  [Configuring OnionShare](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
+####  [Configuring OnionShare](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare)
 ####  [Public Mode](https://github.com/micahflee/onionshare/wiki/Public-Mode)
 ####  [Using the Auto-stop Timer](https://github.com/micahflee/onionshare/wiki/Using-the-Auto-Stop-Timer)
 ####  [Legacy Addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses)
