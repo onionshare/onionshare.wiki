@@ -4,7 +4,7 @@ OnionShare has an advanced option, "Create Stealth Onion Service". This will mak
 
 ## What is a stealth onion service?
 
-With normal onion services, anyone that knows your onion address can connect to it over the Tor network. When you use OnionShare, this should only be you and the person you send the link to. However, it's also possible that malicious Tor nodes that serve as hidden service directories could learn the onion address and try to connect to it. Even if this happens, OnionShare is still secure -- see the [security design document](https://github.com/micahflee/onionshare/wiki/Security-Design) for more information -- but it's better if it's simply impossible for anyone else to connect to the onion service at all.
+With normal onion services, anyone that knows your onion address can connect to it over the Tor network. When you use OnionShare, this should only be you and the person you send the link to. However, it's also possible that malicious Tor nodes that serve as hidden service directories could learn the onion address and try to connect to it. Even if this happens, OnionShare is still secure -- see the [security design document](https://github.com/micahflee/onionshare/wiki/Security-Design) for more info -- but it's better if it's simply impossible for anyone else to connect to the onion service at all.
 
 This is what stealth onion services are. If you're using a stealth onion service and an attacker learns your onion address, they still can't connect to it. To connect, you need to edit your Tor configuration file and add a secret `HidServAuth` string to it. This way, even malicious Tor nodes that are hidden service directories can't connect to your OnionShare service at all.
 
@@ -16,7 +16,7 @@ Open OnionShare and add the files you'd like to share. Check "Advanced Options",
 
 ![](https://raw.githubusercontent.com/wiki/micahflee/onionshare/images/onionshare-server-stealth.png)
 
-In this example, here are the two pieces of information I need to send to the recipient for them to download the file:
+In this example, here are the two pieces of info I need to send to the recipient for them to download the file:
 
 * URL: `http://fjqkh7xe7ol4tqws.onion/duct-crock`
 * HidServAuth: `HidServAuth fjqkh7xe7ol4tqws.onion 9OVr5C6O7eyaJk8drubXVw`
