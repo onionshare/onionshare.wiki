@@ -4,6 +4,10 @@ Locale files (including the default English) are stored in JSON files within the
 
 ## How to add or improve translations
 
+OnionShare now uses the easy and copyleft [Weblate](https://hosted.weblate.org/projects/onionshare/translations/)
+
+## Or the Hard Way
+
 ### Step 1 - Clone or fork
 
 Clone this repository with Git (or even better, [fork the repository](https://help.github.com/articles/fork-a-repo/) so that you can send a pull request later)
@@ -18,9 +22,9 @@ If your language is not in the list of files, just create a new file. You may wa
 
 ### Step 3 - Update strings
 
-You can now update or add new strings for keys in the json file.
+You can now update or add new strings for keys in the JSON file.
 
-For example, to add a translation for the notification bubble when a user starts downloading a share, you would add or update a line in the json with the key `systray_download_started_title`, as referenced from the English json:
+For example, to add a translation for the notification bubble when a user starts downloading a share, you would add or update a line in the json with the key `systray_download_started_title`, as referenced from the English JSON:
 
 ```
     "systray_download_started_message": "A user started downloading your files",
@@ -30,7 +34,7 @@ Keep the key name on the left the same, and on the right, replace with the equiv
 
 The goal is to have an equivalent entry for every one of the 'keys' found in the en.json file.
 
-If the key doesn't exist in your language's json file, then you should create it. 
+If the key doesn't exist in your language's JSON file, then you should create it. 
 
 You must not add two entries with the same key name (instead update the existing entry).
 
