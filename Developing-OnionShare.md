@@ -5,7 +5,7 @@ https://lists.riseup.net/www/subscribe/onionshare-dev
 
 ## Getting started
 
-To get started developing for OnionShare, you should clone this repo, and then consult the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md) page. That page contains the technical instructions and commands necessary to install dependencies, depending on your platform.
+To get started developing for OnionShare, you should clone this repo, and then consult the [BUILD.md](https://github.com/micahflee/onionshare/blob/develop/BUILD.md) page. That page contains the technical instructions and commands necessary to install dependencies, depending on your platform.
 
 ## Running OnionShare without making a package
 
