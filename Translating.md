@@ -4,10 +4,8 @@ Locale files (including the default English) are stored in JSON files within the
 
 ## How to add or improve translations
 
-OnionShare now uses the easy and copyleft [Weblate](https://hosted.weblate.org/projects/onionshare/translations/)
-
-
-Thanks for helping translate OnionShare!
+The Localization Lab also has some [documentation about translating OnionShare](https://wiki.localizationlab.org/index.php/OnionShare)
+OnionShare now uses the easy and copyleft [Weblate](https://hosted.weblate.org/projects/onionshare/translations/).
 
 ## Status of translations
 
