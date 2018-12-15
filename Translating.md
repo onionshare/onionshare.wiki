@@ -1,4 +1,4 @@
-OnionShare is capable of having most of its interface translated into other languages, making it easier for people all around the world to use it.
+OnionShare is capable of having most of its interface translated into other languages, because we want to make it easier for people all around the world to use it.
 
 Locale files (including the default English) are stored in JSON files within the OnionShare codebase.
 
