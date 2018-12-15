@@ -10,6 +10,8 @@ OnionShare now uses the easy and copyleft [Weblate](https://hosted.weblate.org/p
 
 ## Status of translations
 
+This is the situation with translations now. If you want to translate a language that is not here, please write us to the mailing list: onionshare-dev (at) lists.riseup.net
+
 <a href="https://hosted.weblate.org/engage/onionshare/?utm_source=widget">
 <img src="https://hosted.weblate.org/widgets/onionshare/-/translations/multi-auto.svg" alt="Translation status" />
 </a>
