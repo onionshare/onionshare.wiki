@@ -1,7 +1,9 @@
-## Developer and designing mailing list
+## Developer and designer collaboration
 
 OnionShare has a mailing list for developers and and designers to discuss the project. You can subscribe here:
 https://lists.riseup.net/www/subscribe/onionshare-dev
+
+It also has an open Keybase team that we use as a chat room, and also for shared files that aren't part of the git repository. (It's also an easy way to send end-to-end encrypted direct messages to others in the OnionShare community, like OnionShare addresses.) To use Keybase, you need to download the [Keybase app](https://keybase.io/download) (it's open source), make an account, and [join this team](https://keybase.io/team/onionshare).
 
 ## Getting started
 
