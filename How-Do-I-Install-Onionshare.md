@@ -20,6 +20,10 @@ sudo dnf install onionshare
 ```
 
 ### Other Linux
-Follow [these build instructions](https://github.com/micahflee/onionshare/blob/master/BUILD.md#gnulinux) on different version of Linux to install.
+OnionShare may be available in your operating system's package manager:
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/onionshare.svg)](https://repology.org/metapackage/onionshare/versions)
+
+Follow [these build instructions](https://github.com/micahflee/onionshare/blob/master/BUILD.md#gnulinux) to install build from the source code.
 
 You may also need to check the [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support) document for help with your specific Linux distro's release and dependent packages.
