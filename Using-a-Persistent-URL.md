@@ -13,5 +13,3 @@ If you uncheck this setting, the persistent URL and slug will be permanently rem
 ## Things you should know about Persistent Mode
 
 *CAUTION*: Be aware that using a persistent URL means that the 'private key' is saved to your OnionShare settings file. This key is very secret (if it is stolen, another user can set up an Onion Service on that same URL), so you should take extra care not to allow your OnionShare settings file to be obtained by malicious means.
-
-*NOTE*: As of OnionShare 2.0, persistent mode can only be used with [legacy (v2) style onion addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses). Persistent mode is not yet possible for next-gen or v3 style .onions. This is expected to become possible somewhere after December 2018.
