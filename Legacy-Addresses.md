@@ -22,8 +22,6 @@ You can also check the box 'Use legacy addresses' to force the legacy mode if fo
 
 ## Why is the legacy mode enabled and grayed out in Settings?
 
-At the time of writing, the next-gen .onion service is not stable when used in conjunction with [Persistent mode](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL) (re-usable addresses).
+You have [Stealth Mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services) enabled. Stealth Mode (also known as 'Client Auth') is not yet supported in OnionShare with next-gen addresses.
 
-Also, [Stealth Mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services) is not yet supported with next-gen addresses.
-
-For this reason, if you choose to use Persistent or Stealth Mode, you implicitly force Legacy mode on, and that cannot be turned off until both Persistent and Stealth mode are disabled.
+For this reason, if you choose to use Stealth Mode, you implicitly force Legacy mode on, and that cannot be turned off until Stealth mode is disabled.
