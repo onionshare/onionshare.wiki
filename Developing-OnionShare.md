@@ -3,7 +3,7 @@
 OnionShare has a mailing list for developers and and designers to discuss the project. You can subscribe here:
 https://lists.riseup.net/www/subscribe/onionshare-dev
 
-It also has an open Keybase team that we use as a chat room, and also for shared files that aren't part of the git repository. (It's also an easy way to send end-to-end encrypted direct messages to others in the OnionShare community, like OnionShare addresses.) To use Keybase, you need to download the [Keybase app](https://keybase.io/download) (it's open source), make an account, and [join this team](https://keybase.io/team/onionshare). Within the app, go to Teams, click "Join a Team", and type "onionshare".
+It also has an open Keybase team that we use as a chatroom, and also for shared files that aren't part of the Git repository. (It's also an easy way to send end-to-end encrypted direct messages to others in the OnionShare community, like OnionShare addresses.) To use Keybase, you need to download the [Keybase app](https://keybase.io/download) (it's libre software), make an account, and [join this team](https://keybase.io/team/onionshare). Within the app, go to Teams, click "Join a Team", and type "onionshare".
 
 ## Getting started
 
@@ -23,7 +23,7 @@ For example, to start the GUI based on the current source code in your working c
 ./dev_scripts/onionshare-gui
 ```
 
-Note that the dev scripts do not support 'bundled tor' mode when running on Windows or macOS. Instead, you should start Tor Browser in the background, or use a system tor. For more information see [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor).
+Note that the dev scripts do not support 'bundled tor' mode when running on Windows or macOS. Instead, you should start Tor Browser in the background, or use a system tor. For more info, see [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor).
 
 If using Debian Jessie, bundled Tor will work if you obtain newer Tor and Stem - see the [Linux Distribution Support](Linux-Distribution-Support) page.
 
@@ -45,7 +45,7 @@ The resulting package is now available in the dist/ subfolder and can be execute
 ./dist/OnionShare.app/Contents/MacOS/onionshare-gui
 ```
 
-If you subsequently modify a .py file, re-running the install script will detect the changed file and re-bundle up the necessary bits. Or to completely re-bundle (which on macOS would then mean re-downloading Tor from the Tor Browser dmg), you can remove the dist dir and re-run the script.
+If you subsequently modify a .py file, re-running the install script will detect the changed file and re-bundle up the necessary bits. Or to completely re-bundle (which on macOS would then mean re-downloading Tor from the Tor Browser DMG), you can remove the dist dir and re-run the script.
 
 See `BUILD.md` for instructions in Windows and macOS.
 
@@ -57,7 +57,7 @@ When developing, it's convenient to add the `--debug` flag to either the dev scr
 ./dist/OnionShare.app/Contents/MacOS/onionshare-gui --debug
 ```
 
-This flag prints a lot of helpful messages to stdout, such as when certain objects are initialized, when events occur (such as buttons clicked, settings saved or reloaded), and flags sent to functions such as starting the onion web server.
+This flag prints a lot of helpful messages to stdout, such as when certain objects are initialized, when events occur (such as buttons clicked, settings saved or reloaded), and flags sent to functions such as starting the onion web-server.
 
 ```
 Miguels-MacBook-Pro:onionshare miguel$ ./dev_scripts/onionshare-gui  --debug
@@ -104,7 +104,7 @@ This can be useful when learning the chain of events that occur when using the a
 
 If you want to obtain debug output from the onionshare-gui.exe on Windows, you will need to edit install\pyinstaller.spec and change ```console=False``` to ```console=True```
 
-Then rebuild the exe with install\build_exe.bat (you may need to comment out the signtool commands in the build_exe.bat as well as the onionshare.nsi files, as per the BUILD.md instructions).
+Then rebuild the EXE with install\build_exe.bat (you may need to comment out the signtool commands in the build_exe.bat as well as the onionshare.nsi files, as per the BUILD.md instructions).
 
 After this, you can run ```onionshare-gui.exe --debug``` from a cmd.exe to obtain debug output of the running GUI process.
 
