@@ -19,17 +19,17 @@ This is a planning document for developers to provide some structure to making m
 
 ### Action
 
-Make a new release containing updated Tor, and only other minor bug fixes already in the master branch (or, make a new branch from the last tagged release *just* for the new Tor (no other fixes), release, and merge that branch into master branch
+Make a new release containing the updated Tor, and only other minor bug fixes already in the master branch (or, make a new branch from the last tagged release *just* for the new Tor release (without any other other fixes) and merge that branch into master branch
 
 ### Timeframe
 
 ~ 72 hours
 
-## General bug fixes, new Tor stable release if available, and minor features
+## General bugfixes, new Tor stable release if available, and minor features.
 
 ### Action
 
-Make a new release as a point release e.g 1.2.1, 1.2.2, etc.
+Make a new release as a point release e.g. 1.2.1, 1.2.2, etc.
 
 ### Timeframe
 
@@ -39,19 +39,17 @@ Review once a month
 
 ### Action
 
-Make a new major release e.g 1.3, 1.4. 'General' point releases from this point on (see above) use the new major release version going forward e.g 1.3.1, 1.3.2
+Make a new major release e.g. 1.3, 1.4. 'General' point releases from this point on (see above) use the new major release version going forward e.g. 1.3.1, 1.3.2
 
 ### Timeframe
 
 Review every three months
 
-
 # Announcement Channels
 
 Website, Twitter
 
-@TODO register @OnionShareApp on Twitter? Add a Google Groups mailing list? Total overkill?
-
+@TODO register @OnionShareApp on ~~Twitter~~ Mastodon? Add a ~~Google Groups~~ Mailman mailing list? Total overkill?
 
 # Security Issues
 
@@ -61,4 +59,4 @@ To be fixed as per the '72 hour' security-related release cycle above.
 
 Commit an advisory notice into a security/ folder of OnionShare that is PGP signed by at least the core developer (similar to QubesOS?)
 
-Announce via usual announcement channels.
+Announce via the usual announcement channels.
