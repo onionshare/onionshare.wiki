@@ -1,4 +1,4 @@
-'Receive Mode' is a new feature as of OnionShare 2.
+'Receive Mode' is a new feature as of OnionShare 2. You can use Receive Mode by clicking the 'Receive' tab (to the right of 'Share') when you open OnionShare. 
 
 # What does Receive Mode do?
 
