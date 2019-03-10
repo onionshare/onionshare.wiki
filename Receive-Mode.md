@@ -70,7 +70,7 @@ As mentioned above, OnionShare in Receive Mode is a sort of 'SecureDrop Lite,' o
 
 ## Use v3 (next-gen) onion addresses if possible
 
-The next-gen or 'v3' onion addresses, which are identifiable by way of being longer, are more secure both in terms of the end-to-end encryption used, as well as being 'unguessable' on the Tor network, if you want to keep your Onion address secret.
+The next-gen or 'v3' onion addresses, which are characterised by their longer length, are more secure both in terms of the end-to-end encryption used, as well as being 'unguessable' on the Tor network, if you want to keep your Onion address secret. If the version of Tor that OnionShare is using is 0.3.5.7 or higher, then next-gen addresses are able to be used.
 
 Since Receive Mode is somewhat 'unsafer' than Share Mode for the user running OnionShare (in terms of receiving files), v3 addresses add some degree of security against malicious users.
 
