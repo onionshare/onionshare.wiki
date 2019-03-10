@@ -30,6 +30,14 @@ Only open files from people you trust, or if you have reason to think the file i
 
 For safety, check the file with a virus scanner, and/or copy the file to a USB stick and open it in a live OS such as [Tails](https://tails.boum.org); or if you use [QubesOS](https://qubes-os.org), you can open them in a DisposableVM.
 
+# How do I stop Receive Mode?
+
+Receive mode stays running until you click 'Stop' in OnionShare, or close OnionShare altogether.
+
+You can also use the [Auto-Stop Timer](https://github.com/micahflee/onionshare/wiki/Using-the-Auto-Stop-Timer) feature to automatically stop the service at a certain time.
+
+Receive Mode does not automatically stop after an upload is received (unlike in Share Mode, which by default stops after a user downloads a share).
+
 # Large uploads get stuck at around 99%
 
 As at March 2019, there is a bug in Mozilla Firefox, which Tor Browser is based on. When Javascript is disabled, and when the NoScript extension is operating with default settings (it is shipped with Tor Browser), this currently affects large uploads from being sent. This bug is not OnionShare specific, it also affects other projects such as SecureDrop, or in theory, any HTML form being used in Tor Browser to send large files.
