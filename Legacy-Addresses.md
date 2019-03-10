@@ -16,7 +16,7 @@ You can find out more about next-gen .onions on [the Tor wiki](https://trac.torp
 
 ## Which version does OnionShare use?
 
-As of OnionShare 2.0, v3 addresses are used by default if the version of Tor in use supports them. If your version of Tor is too old, OnionShare will fall back to using legacy addresses. 
+As of OnionShare 2.0, v3 addresses are used by default if the version of Tor in use supports them (0.3.5.7 or higher). If your version of Tor is too old (less than 0.3.5.7), OnionShare will fall back to using legacy addresses. 
 
 You can also check the box 'Use legacy addresses' to force the legacy mode if for some reason you don't want to use the next-gen address format.
 
