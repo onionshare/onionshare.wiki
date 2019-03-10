@@ -46,7 +46,7 @@ See the bug report https://github.com/micahflee/onionshare/issues/899 for more i
 
 ## Public Mode
 
-If you intend on advertising your OnionShare URL in Receive Mode, for instance on Twitter or on your website, it's recommended to use Public Mode (configurable in the Settings). 
+If you intend on advertising your OnionShare URL in Receive Mode, for instance on Twitter or on your website, it's recommended to use [Public Mode](https://github.com/micahflee/onionshare/wiki/Public-Mode) (configurable in the Settings). 
 
 Public Mode will remove the suffixed 'slug' from the address (since the slug is only there to try and make it harder to 'guess' access to your OnionShare service). 
 
@@ -54,7 +54,7 @@ It will also remove the default rate-limiting protection which would otherwise d
 
 ## Persistent Mode
 
-Again, if you intend on advertising your OnionShare Receive Mode as a long-lived service, you would do well to enable Persistent Mode. This will make sure that your OnionShare address remains the same even after you restart OnionShare or your computer. By default, each time OnionShare starts a service, the address is different.
+Again, if you intend on advertising your OnionShare Receive Mode as a long-lived service, you would do well to enable [Persistent Mode](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL). This will make sure that your OnionShare address remains the same even after you restart OnionShare or your computer. By default, each time OnionShare starts a service, the address is different.
 
 ## Use SecureDrop if your threat model requires it
 
