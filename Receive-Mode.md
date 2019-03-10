@@ -4,7 +4,7 @@
 
 Receive Mode lets people upload files _to_ your OnionShare via Tor Browser, instead of the default and traditional mode of sharing files _from_ your OnionShare, to users using Tor Browser.
 
-In Receive Mode, you start an Onion service and communicate the URL to your contact. That contact loads the URL in Tor Browser and is able to upload files, which arrive on your computer running OnionShare.
+In Receive Mode, you start an Onion service and communicate the resulting address to your contact. That contact loads the address in Tor Browser and is able to upload files using a form on the page, which arrive on your computer running OnionShare.
 
 # What is the use case?
 
