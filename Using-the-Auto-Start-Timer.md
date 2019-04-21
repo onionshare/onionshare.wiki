@@ -14,11 +14,16 @@ A countdown timer will also appear on the screen showing how much time is remain
 
 Once the timer has run out, the service will automatically start.
 
+# What if I want to cancel the scheduled share?
+
+You can click the green button to cancel a scheduled share from starting. Or, you can close OnionShare altogether. Note that if your OnionShare address is not [configured to be Persistent](https://github.com/micahflee/onionshare/wiki/Using-a-Persistent-URL), then the address will be different next time.
+
+
 # What is the use case?
 
 You may be planning to share something with another person at a specific time.
 
-Another use case is what is sometimes referred to as a "Dead Man's Switch", which you can [read about elsewhere](https://en.wikipedia.org/wiki/Dead_man%27s_switch#Software).
+Another use case is what is sometimes referred to as a "Dead Man's Switch" - where, as a sort of whistleblower's insurance policy, you can schedule a leak to be shared should anything happen to you. So long as nothing happens to you, you are able to manually cancel the share from starting. You can [read about dead man switches elsewhere](https://en.wikipedia.org/wiki/Dead_man%27s_switch#Software).
 
 # Sharing in a precise time window with auto-start and auto-stop
 
