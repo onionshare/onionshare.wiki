@@ -1,6 +1,6 @@
 OnionShare 1.2 ships with a new feature called the 'auto-stop timer'.
 
-This feature is present in the main window of the app, as a checkbox which can be enabled before you start a share.
+This feature can be enabled in the Settings dialog, and then its configuration options appear in the main window when you are preparing a share.
 
 ### Setting the auto-stop timer
 
