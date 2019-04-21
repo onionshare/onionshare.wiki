@@ -8,7 +8,7 @@ The auto-start timer allows you to schedule a share to start at some time in the
 
 When you configure a date and time for an auto-start share, and then click 'Start sharing', OnionShare will say that the share is 'scheduled' rather than starting it immediately. 
 
-However, it will display the OnionShare URL (and the HidServAuth if you are using Stealth Mode) in advance, so that you are able to communicate the URL in advance to your contact.
+However, it will display the OnionShare URL (and the HidServAuth if you are using Stealth Mode) in advance, so that you are able to communicate the URL to your contact before the share starts.
 
 A countdown timer will also appear on the screen showing how much time is remaining before the share starts.
 
