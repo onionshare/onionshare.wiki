@@ -1,6 +1,6 @@
 OnionShare 2.1 ships with a new feature called the 'auto-start timer'.
 
-This feature can be enabled in the Settings dialog, and then its configuration options appear in the main window when you are preparing a share.
+This feature can be enabled in the [Settings dialog](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare), and then its configuration options appear in the main window when you are preparing a share.
 
 # What does the auto-start timer do?
 
