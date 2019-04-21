@@ -29,3 +29,5 @@ Remember that if your OnionShare is configured to automatically stop after the f
 # Command line use
 
 The auto-start feature, same as the auto-stop feature, is available as a command line flag, with the flag `--auto-stop-timer <int>`, where `<int>` is a value in seconds.
+
+For example, `--auto-start-timer 3600` will automatically start the share in 1 hour.
