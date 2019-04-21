@@ -1,0 +1,29 @@
+OnionShare 2.1 ships with a new feature called the 'auto-start timer'.
+
+This feature can be enabled in the Settings dialog, and then its configuration options appear in the main window when you are preparing a share.
+
+# What does the auto-start timer do?
+
+The auto-start timer allows you to schedule a share to start at some time in the future.
+
+When you configure a date and time for an auto-start share, and then click 'Start sharing', OnionShare will say that the share is 'scheduled' rather than starting it immediately. 
+
+A countdown timer will also appear on the screen showing how much time is remaining before the share starts.
+
+Once the timer has run out, the service will automatically start.
+
+# What is the use case?
+
+You may be planning to share something with another person at a specific time.
+
+Another use case is what is sometimes referred to as a "Dead Man's Switch", which you can [read about elsewhere](https://en.wikipedia.org/wiki/Dead_man%27s_switch#Software).
+
+# Sharing in a precise time window with auto-start and auto-stop
+
+You can enable both the auto-start and auto-stop timer settings in order to make available a share for a very precise fixed time. You can schedule the share to start at, say, 3:00PM, and automatically stop at 4:30PM.
+
+Remember that if your OnionShare is configured to automatically stop after the first download of a Share Mode share, the share may still stop before the auto-stop time.
+
+# Command line use
+
+The auto-start feature, same as the auto-stop feature is available as a command line flag, with the flag `--auto-stop-timer <int>`, where `<int>` is a value in seconds.
