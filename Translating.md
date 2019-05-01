@@ -8,6 +8,13 @@ The Localization Lab has some [documentation about translating OnionShare](https
 
 OnionShare now uses the easy and copyleft [Weblate](https://hosted.weblate.org/projects/onionshare/translations/).
 
+## Suggestions for original English strings.
+
+Sometimes the original English string could be improved, which makes it easier to translate into other languages.
+
+If you have suggestions for a better English string, please open a Github issue here, rather than commenting in Weblate. This ensures the upstream developers will definitely see the suggestion, and can potentially modify the string via the usual peer review Git processes.
+
+
 ## Status of translations
 
 This image shows the current translation status.
