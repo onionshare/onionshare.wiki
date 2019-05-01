@@ -8,7 +8,7 @@ The Localization Lab has some [documentation about translating OnionShare](https
 
 OnionShare now uses the easy and copyleft [Weblate](https://hosted.weblate.org/projects/onionshare/translations/).
 
-## Suggestions for original English strings.
+## Suggestions for original English strings
 
 Sometimes the original English string could be improved, which makes it easier to translate into other languages.
 
