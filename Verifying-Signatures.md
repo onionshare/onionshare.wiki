@@ -66,6 +66,8 @@ The WARNING shown above, is not a problem with the package: it only means you ha
 
 ## How does this prove Micah signed the key?
 
-GPG relies on the premise that you trust that Micah is the real owner of the above GPG key. Providing this trust is not possible via OnionShare, but by the 'web of trust', or if you've been given Micah's public key personally.
+GPG relies on the premise that you trust that Micah is the real owner of the above GPG key. Providing this trust is not possible via OnionShare, but by the 'web of trust', or if you've been given Micah's public key personally, or by someone you trust, who trusts the key.
 
-Using the web of trust is beyond the scope of this wiki, but other online guides such as that at [Qubes OS](https://www.qubes-os.org/security/verifying-signatures/) and the [Tor Project](https://2019.www.torproject.org/docs/verifying-signatures.html.en) may be of use.
+Using or participating in the GPG web of trust is beyond the scope of this wiki. Many online guides exist.
+
+Other online guides regarding verifying GPG signatures such as that at [Qubes OS](https://www.qubes-os.org/security/verifying-signatures/) and the [Tor Project](https://2019.www.torproject.org/docs/verifying-signatures.html.en) may also be of use.
