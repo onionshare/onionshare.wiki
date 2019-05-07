@@ -24,6 +24,6 @@ OnionShare may be available in your operating system's package manager:
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/onionshare.svg)](https://repology.org/metapackage/onionshare/versions)
 
-Follow [these build instructions](https://github.com/micahflee/onionshare/blob/master/BUILD.md#gnulinux) to install build from the source code.
+Follow [these build instructions](https://github.com/micahflee/onionshare/blob/master/BUILD.md#linux) to install build from the source code.
 
 You may also need to check the [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support) document for help with your specific Linux distro's release and dependent packages.
