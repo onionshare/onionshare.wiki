@@ -49,16 +49,16 @@ Review every three months
 
 # Announcement Channels
 
-Website, Twitter
-
-@TODO register @OnionShareApp on ~~Twitter~~ Mastodon? Add a ~~Google Groups~~ Mailman mailing list? Total overkill?
+Website: https://onionshare.org
+Twitter: https://twitter.com/micahflee
+Mailing list: https://lists.riseup.net/www/subscribe/onionshare-dev
 
 # Security Issues
 
-To be reported via e-mail to @TODO (PGP encrypted if possible).
+To be reported via e-mail to micah@micahflee.com (PGP encrypted if possible).
 
 To be fixed as per the '72 hour' security-related release cycle above.
 
-Commit an advisory notice into a security/ folder of OnionShare that is PGP signed by at least the core developer (similar to QubesOS?)
+@TODO: Commit an advisory notice into a security/ folder of OnionShare that is PGP signed by at least the core developer (similar to QubesOS?)
 
 Announce via the usual announcement channels.
