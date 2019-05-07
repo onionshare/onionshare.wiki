@@ -30,6 +30,8 @@ They should be linked on the front page of https://onionshare.org, beneath where
 
 We recommend you use Tor Browser to view the OnionShare via its [.onion address](http://lldan5gahapx5k7iafb3s4ikijc4ni7gx5iywdflkba5y2ezyg6sjgyd.onion) for added integrity. Micah has also [signed the validity of the .onion address](https://onionshare.org/onion.txt)!
 
+The signatures, along with the binaries, are also available on the [Github 'Releases' page](https://github.com/micahflee/onionshare/releases).
+
 ## How do I verify the signature?
 
 Once you have imported Micah's key into your keychain, downloaded the binary, and downloaded the .asc signature, you can verify the binary via the command line like so:
