@@ -66,7 +66,7 @@ If you don't see 'Good signature from', then there might be a problem with the i
 
 The WARNING shown above, is not a problem with the package: it only means you have not defined any level of 'trust' regarding Micah's GPG key itself.
 
-## How does this prove Micah signed the key?
+## How does this prove that it was Micah who signed the binary?
 
 GPG relies on the premise that you trust that Micah is the real owner of the above GPG key. Providing this trust is not possible via OnionShare, but by the 'web of trust', or if you've been given Micah's public key personally, or by someone you trust, who trusts the key.
 
