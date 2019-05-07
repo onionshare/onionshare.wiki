@@ -12,7 +12,7 @@ Comes with **tor 0.3.3.9**, **python3-stem 1.6.0**, and **python3-sha3 1.0.2**, 
 
 Comes with **tor 0.2.9.9**, **python3-stem 1.5.3**, so OnionShare is almost fully supported.
 
-If you want to use next-gen .onion addresses in OnionShare 2.0, you will need to also run `pip3 install pysha3`, and use the [TorProject's deb.torproject.org Apt repository](https://www.torproject.org/docs/debian.html.en#ubuntu).
+If you want to use next-gen .onion addresses in OnionShare 2.0, you will need to upgrade Tor using the [TorProject's deb.torproject.org Apt repository](https://www.torproject.org/docs/debian.html.en#ubuntu).
 
 ## Debian 8 (Jessie)
 
@@ -50,6 +50,8 @@ Comes with **tor 0.2.8.8** and **python3-stem 1.4.1b**. So you get ephemeral oni
 ## Ubuntu 16.04 LTS (Xenial)
 
 Comes with **tor 0.2.7.6** and **python3-stem 1.4.1b**. So you get ephemeral onion services, but you need a newer version of python3-stem for stealth onion services to work.
+
+If you want to use next-gen .onion addresses in OnionShare 2.0, you will need to upgrade Tor using the [TorProject's deb.torproject.org Apt repository](https://www.torproject.org/docs/debian.html.en#ubuntu).
 
 ## Ubuntu 14.04 LTS (Trusty)
 
