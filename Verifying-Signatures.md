@@ -6,7 +6,7 @@ The MacOS and Windows packages are signed by Micah Lee, the core developer, usin
 
 ## Where do I get Micah's GPG key?
 
-You can obtain Micah's GPG key from [Keybase](https://keybase.io/micahflee), from [his website](https://micahflee.com/micah.asc).
+You can obtain Micah's GPG key from [Keybase](https://keybase.io/micahflee), or from [his website](https://micahflee.com/micah.asc), or from a keyserver (see command line examples below).
 
 ### MacOS
 
