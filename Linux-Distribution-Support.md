@@ -1,6 +1,6 @@
 OnionShare uses ephemeral onion services, which requires **tor 0.2.7.1** and **python3-stem 1.4.0**. To use the stealth onion service feature, OnionShare requires **tor 0.2.9.1** and **python3-stem 1.5.0**.
 
-Also, as of version 2.0, OnionShare depends on python3-sha3 (also known as pysha3) in order to support [next-gen onion addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses).
+Also, as of version 2.0, OnionShare requires Tor v0.3.5.7 in order to use [next-gen onion addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses). If your Tor version is older than 0.3.5,7, OnionShare will still work, but it will use the legacy, shorter .onion addresses.
 
 But older Linux distributions don't always have new enough packages. Here's how OnionShare is currently supported.
 
