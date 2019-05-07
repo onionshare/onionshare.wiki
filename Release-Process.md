@@ -1,5 +1,7 @@
 This is a planning document for developers to provide some structure to making more frequent planned releases.
 
+The official release process is [documented in the BUILD.md inside the repo.](https://github.com/micahflee/onionshare/blob/develop/BUILD.md#making-releases).
+
 - [Release frequency/scenarios](#release-frequencyscenarios)
  * [New Tor security release/other security issue](#new-tor-security-release-contains-security-fixes-that-affect-v2-onion-services-or-other-onionshare-security-issue)
    * [Action](#action)
