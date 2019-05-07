@@ -3,6 +3,7 @@
 ### Installation Help
 ####  [How do I install OnionShare?](https://github.com/micahflee/onionshare/wiki/How-Do-I-Install-Onionshare)
 ####  [Linux Distribution Support](https://github.com/micahflee/onionshare/wiki/Linux-Distribution-Support)
+####  [Verifying Signatures](https://github.com/micahflee/onionshare/wiki/Verifying-Signatures)
 
 ### User Guide
 ####  [Connecting to Tor](https://github.com/micahflee/onionshare/wiki/Connecting-to-Tor)
