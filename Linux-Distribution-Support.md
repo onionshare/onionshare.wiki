@@ -53,18 +53,7 @@ Comes with **tor 0.2.7.6** and **python3-stem 1.4.1b**. So you get ephemeral oni
 
 ## Ubuntu 14.04 LTS (Trusty)
 
-Like Debian 8, you can depend on Tor Project's own Debian repositories, and install newer Stem via pip3.
-
-```
-echo "deb http://deb.torproject.org/torproject.org trusty main" | sudo tee -a /etc/apt/sources.list.d/torproject.list
-gpg --keyserver keys.gnupg.net --recv A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89
-gpg --export A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89 | sudo apt-key add -
-sudo apt-get update
-sudo apt-get install -y tor python3-pip
-sudo pip3 install stem stdeb
-```
-
-Now you should proceed per the Linux section of the [BUILD.md](https://github.com/micahflee/onionshare/blob/master/BUILD.md), but don't worry about installing ```python3-stem``` or ```python3-stdeb``` (because you fetched a newer version via pip3 above). If you intend on making a .deb package, you *will* have to install python3-stem to satisfy the hard-coded dependency, but your system should still use the newer stem installed via pip3 anyway.
+Ubuntu 14.04 is EOL'd as of April 2019. You should upgrade to (at least) 16.04 and try the instructions above.
 
 ## OpenSuSE Leap 15.0
 
