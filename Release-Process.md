@@ -49,9 +49,12 @@ Review every three months
 
 # Announcement Channels
 
-Website: https://onionshare.org
-Twitter: https://twitter.com/micahflee
-Mailing list: https://lists.riseup.net/www/subscribe/onionshare-dev
+OnionShare versions are announced via the following channels:
+
+ * Website: https://onionshare.org
+ * Twitter: https://twitter.com/micahflee
+ * Mastodon: https://mastodon.social/@micahflee
+ * Mailing list: https://lists.riseup.net/www/subscribe/onionshare-dev
 
 # Security Issues
 
