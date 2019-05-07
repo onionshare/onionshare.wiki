@@ -3,6 +3,8 @@ To install Onionshare, please visit the [official website](https://onionshare.or
 ### Windows and Mac OS
 The [Onionshare website](https://onionshare.org/) always shows the latest available release for Windows and Mac, and links to downloadable packages. They are always signed by the developer 'Micah Lee', using a valid developer certificate.
 
+You can find older versions of OnionShare at https://onionshare.org/dist/
+
 ### Ubuntu
 On Ubuntu, open a terminal and type:
 
