@@ -90,7 +90,7 @@ The location of the JSON file varies depending on your operating system:
 
 **Mac OS**
 
- + In `~/Library/Application Support/Onionshare/onionshare.json`
+ + In `~/Library/Containers/com.micahflee.onionshare/Data/Library/Application Support/OnionShare/onionshare.json`
 
 **Windows** 
 
