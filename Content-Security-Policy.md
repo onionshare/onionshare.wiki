@@ -2,7 +2,7 @@
 
 OnionShare, by default, sets a Content Security Policy (CSP) header in order to make sure third party content cannot be loaded by the Tor Browser when viewing an OnionShare page. Only assets which are local to the OnionShare service can be loaded.
 
-You can read more about the Content Security Policy header and standard here
+You can read more about the Content Security Policy header and standard [here](https://en.wikipedia.org/wiki/Content_Security_Policy)
 
 ## Website Mode and the CSP header
 
