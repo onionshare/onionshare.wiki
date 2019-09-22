@@ -21,6 +21,7 @@
 ####  [Using Bridges](https://github.com/micahflee/onionshare/wiki/Using-Bridges)
 ####  [Using Stealth mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services)
 ####  [Using the Command Line](https://github.com/micahflee/onionshare/wiki/Using-the-Command-Line)
+####  [Content Security Policy in Website Mode](https://github.com/micahflee/onionshare/wiki/Content-Security-Policy)
 
 ### Development Docs
 ####  [Developing OnionShare](https://github.com/micahflee/onionshare/wiki/Developing-OnionShare)
