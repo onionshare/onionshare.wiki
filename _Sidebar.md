@@ -10,6 +10,7 @@
 ####  [Configuring OnionShare](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare)
 ####  [Public Mode](https://github.com/micahflee/onionshare/wiki/Public-Mode)
 ####  [Receive Mode](https://github.com/micahflee/onionshare/wiki/Receive-Mode)
+####  [Website Mode](https://github.com/micahflee/onionshare/wiki/Website-Mode)
 ####  [Using the Auto-Start Timer](https://github.com/micahflee/onionshare/wiki/Using-the-Auto-Start-Timer)
 ####  [Using the Auto-Stop Timer](https://github.com/micahflee/onionshare/wiki/Using-the-Auto-Stop-Timer)
 ####  [Legacy Addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses)
