@@ -6,11 +6,9 @@ In the OnionShare main interface, beginning with version 2.2, you can publish a 
 
 OnionShare allows you to publish a website as an onion service very quickly. 
 
-When you add an index.html file, and/or any collection of static assets OnionShare creates an onion service and make it available on the Tor network.
+When you add an index.html file (along with any static files such as images, CSS etc) and share it under 'Website Mode', then your site will be viewable on the Tor network as an onion service as the actual website itself (not as an OnionShare interface). The onion service will actually render that HTML in Tor Browser just like any other website.
 
-Onion services are an excellent way to offer to your users a secure browsing experience. If you want to learn more about how Onion services work, go [here https://2019.www.torproject.org/docs/onion-services.html.en].
-
-If you don't have an index.html, OnionShare will show a directory listing of your assets instead. In directory listing, each file can be opened, and there is no download button for the compressed archive, but a single download link for each file. You can also navigate within subdirectories and use breadcrumbs to navigate back.
+If you don't have an index.html, OnionShare will show a directory listing of your files instead. In directory listing, each file can be opened, and there is no download button for the compressed archive, but instead each individual asset can be right-clicked and downloaded like any other web page asset. You can also navigate within subdirectories and use breadcrumbs to navigate back.
 
 # .onion Website Settings
 
@@ -25,3 +23,7 @@ If you enable Public Mode, there will be no HTTP authentication (username/passwo
 Remember that your web service is using your local computer as a server. If you Stop sharing, the website will disappear, and the onion URL won't be reused.
 
 If you want to be able to re-start OnionShare and publish the same website under the same onion URL, be sure to enable “Use a persistent address” in the settings – this means that if you close OnionShare and re-open it again (for example, if you have to install updates on the computer and reboot it), the URL will stay the same the next time you start the server. If you don’t use a persistent address, every URL is temporary, and there’s no way to re-use an old URL.
+
+# Content Security Policy
+
+By default, OnionShare adds a Content-Security-Policy header to the onion service. This can interfere with your site functionality, depending on its nature. [Read this page for more information](https://github.com/micahflee/onionshare/wiki/Content-Security-Policy).
