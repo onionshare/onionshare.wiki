@@ -51,44 +51,51 @@ See `BUILD.md` for instructions in Windows and macOS.
 
 ## Debugging
 
-When developing, it's convenient to add the `--debug` flag to either the dev script (see above), or as an arg to your packaged version.
+When developing, it's convenient to add the `--verbose` flag to either the dev script (see above), or as an arg to your packaged version.
 
 ```
-./dist/OnionShare.app/Contents/MacOS/onionshare-gui --debug
+./dist/OnionShare.app/Contents/MacOS/onionshare-gui --verbose
 ```
 
 This flag prints a lot of helpful messages to stdout, such as when certain objects are initialized, when events occur (such as buttons clicked, settings saved or reloaded), and flags sent to functions such as starting the onion web-server.
 
 ```
-Miguels-MacBook-Pro:onionshare miguel$ ./dev_scripts/onionshare-gui  --debug
-Onionshare 1.1.dev1 | https://onionshare.org/
-[May 23 2017 10:18:54] Onion.__init__
-[May 23 2017 10:18:54] OnionShare.__init__
-[May 23 2017 10:18:54] OnionShareGui.__init__
-[May 23 2017 10:18:54] Settings.__init__
-[May 23 2017 10:18:54] Settings.load
-[May 23 2017 10:18:55] TorConnectionDialog.__init__
-[May 23 2017 10:18:55] TorConnectionDialog.start
-[May 23 2017 10:18:55] TorConnectionThread.__init__
-[May 23 2017 10:18:55] TorConnectionThread.run
-[May 23 2017 10:18:55] Onion.connect
-[May 23 2017 10:18:56] TorConnectionDialog._connected_to_tor
-[May 23 2017 10:18:56] UpdateThread.__init__
-[May 23 2017 10:18:56] UpdateThread.run
-[May 23 2017 10:18:56] UpdateChecker.__init__
-[May 23 2017 10:18:56] UpdateChecker.check: force=False
-[May 23 2017 10:18:56] Settings.__init__
-[May 23 2017 10:18:56] Settings.load
-[May 23 2017 10:19:01] OnionShareGui.start_server
-[May 23 2017 10:19:01] OnionShare.set_stealth: stealth=False
-[May 23 2017 10:19:01] OnionShare.start_onion_service
-[May 23 2017 10:19:01] Onion.start_onion_service
-Configuring onion service on port 17620.
-Starting ephemeral Tor onion service and awaiting publication
-[May 23 2017 10:19:44] OnionShareGui.start_server_step2
- * Running on http://127.0.0.1:17620/ (Press CTRL+C to quit)
-[May 23 2017 10:19:44] OnionShareGui.start_server_step3
-[May 23 2017 10:19:44] OnionShareGui.copy_url
+user@onionshare:~/git/onionshare$ ./dev_scripts/onionshare --verbose test.txt
+OnionShare 2.2 | https://onionshare.org/
+[Oct 14 2019 10:08:12] Web.__init__: is_gui=False, mode=share
+[Oct 14 2019 10:08:12] Web.generate_static_url_path: new static_url_path is /static_fmbypfbiibbsldwinkt6vmxw3y
+[Oct 14 2019 10:08:12] ShareModeWeb.init
+[Oct 14 2019 10:08:12] Onion.__init__
+[Oct 14 2019 10:08:12] Onion.connect
+[Oct 14 2019 10:08:12] Settings.__init__
+[Oct 14 2019 10:08:12] Settings.load
+[Oct 14 2019 10:08:12] Settings.load: Trying to load /home/user/.config/onionshare/onionshare.json
+[Oct 14 2019 10:08:12] Onion.connect: Connected to tor 0.4.1.6
+[Oct 14 2019 10:08:12] Settings.load
+[Oct 14 2019 10:08:12] Settings.load: Trying to load /home/user/.config/onionshare/onionshare.json
+[Oct 14 2019 10:08:12] Web.generate_password: persistent_password=
+[Oct 14 2019 10:08:12] Web.generate_password: built random password: "passable-smell"
+[Oct 14 2019 10:08:12] OnionShare.__init__
+[Oct 14 2019 10:08:12] OnionShare.set_stealth: stealth=False
+[Oct 14 2019 10:08:12] OnionShare.start_onion_service
+[Oct 14 2019 10:08:12] Onion.start_onion_service
+[Oct 14 2019 10:08:12] Settings.load
+[Oct 14 2019 10:08:12] Settings.load: Trying to load /home/user/.config/onionshare/onionshare.json
+Setting up onion service on port 17626.
+[Oct 14 2019 10:08:12] Onion.start_onion_service: key_type=NEW, key_content=ED25519-V3
+[Oct 14 2019 10:08:19] Settings.save
+[Oct 14 2019 10:08:19] Settings.save: Settings saved in /home/user/.config/onionshare/onionshare.json
+Compressing files.
+[Oct 14 2019 10:08:19] ShareModeWeb.init
+[Oct 14 2019 10:08:19] ShareModeWeb.set_file_info_custom
+[Oct 14 2019 10:08:19] ShareModeWeb.build_zipfile_list
+[Oct 14 2019 10:08:19] Web.start: port=17626, stay_open=False, public_mode=False, password=passable-smell
+ * Running on http://127.0.0.1:17626/ (Press CTRL+C to quit)
+
+Give this address to the recipient:
+http://onionshare:passable-smell@mo7ojl7rzp47kcwwaa3svk2rcg6dmyvdk6mifdv5l5fkz52x5javv2yd.onion
+
+Press Ctrl+C to stop the server
 ```
 
 You can add your own debug messages by implementing the 'log' function from onionshare/common e.g:
@@ -106,7 +113,7 @@ If you want to obtain debug output from the onionshare-gui.exe on Windows, you w
 
 Then rebuild the EXE with install\build_exe.bat (you may need to comment out the signtool commands in the build_exe.bat as well as the onionshare.nsi files, as per the BUILD.md instructions).
 
-After this, you can run ```onionshare-gui.exe --debug``` from a cmd.exe to obtain debug output of the running GUI process.
+After this, you can run ```onionshare-gui.exe --verbose``` from a cmd.exe to obtain debug output of the running GUI process.
 
 ## Writing tests
 
