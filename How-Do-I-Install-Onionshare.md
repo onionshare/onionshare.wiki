@@ -14,7 +14,7 @@ sudo apt-get update
 sudo apt-get install onionshare
 ```
 
-## Problem installing due to python3-flask-httpauth package dependency?
+#### Problem installing due to python3-flask-httpauth package dependency?
 
 If you see this error:
 
