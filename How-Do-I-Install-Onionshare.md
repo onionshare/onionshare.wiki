@@ -14,6 +14,30 @@ sudo apt-get update
 sudo apt-get install onionshare
 ```
 
+## Problem installing due to python3-flask-httpauth package dependency?
+
+If you see this error:
+
+```
+The following packages have unmet dependencies: onionshare : 
+Depends: python3-flask-httpauth, but it is not installable 
+E: failed to correct problems, you have held broken packages.
+```
+
+..it's because your version of Ubuntu does not have the python3-flask-httpauth package available.
+
+To work around it, we recommend using the OnionShare version directly from git and installing the dependencies using Pip, instead of installing the OnionShare deb package:
+
+```
+git clone https://github.com/micahflee/onionshare.git
+cd onionshare
+git checkout tags/v2.2
+python3 -m venv venv
+. venv/bin/activate
+pip3 install -r install/requirements.txt
+./dev_scripts/onionshare-gui
+```
+
 ### Fedora
 On Fedora, install from Software or open a terminal and type:
 
