@@ -28,7 +28,7 @@ If you want to be able to re-start OnionShare and publish the same website under
 
 By default, OnionShare adds a Content-Security-Policy header to the onion service. This can interfere with your site functionality, depending on its nature. [Read this page for more information](https://github.com/micahflee/onionshare/wiki/Content-Security-Policy).
 
-# Running in website mode from the command line.
+# Running in website mode from the command line
 
 It is possible to share a static website via the command line. You have to use the onionshare command with the `--website` flag:
 
