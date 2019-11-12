@@ -1,6 +1,6 @@
 OnionShare has an advanced option, "Create Stealth Onion Service". This will make your onion service much more secure, but it also makes it much more difficult for the recipient to connect to it.
 
-*NOTE*: As of OnionShare 2.0, Stealth mode can only be used with [legacy (v2) style onion addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses). Stealth mode is not yet possible in Tor for next-gen or v3 style .onions.
+*NOTE*: As of OnionShare 2.0, Stealth mode can only be used with [legacy (v2) style onion addresses](https://github.com/micahflee/onionshare/wiki/Legacy-Addresses). Stealth mode support for v3 style .onions in OnionShare is tracked in this ticket: https://github.com/micahflee/onionshare/issues/697 .
 
 ## What is a stealth onion service?
 
