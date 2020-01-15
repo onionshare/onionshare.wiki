@@ -38,18 +38,6 @@ You can also use the [Auto-Stop Timer](https://github.com/micahflee/onionshare/w
 
 Receive Mode does not automatically stop after an upload is received (unlike in Share Mode, which by default stops after a user downloads a share).
 
-# Large uploads get stuck at around 99%
-
-As at March 2019, there is a bug in Mozilla Firefox, which Tor Browser is based on. When Javascript is disabled, and when the NoScript extension is operating with default settings (it is shipped with Tor Browser), this currently affects large uploads from being sent. This bug is not OnionShare specific, it also affects other projects such as SecureDrop, or in theory, any HTML form being used in Tor Browser to send large files.
-
-There are two workarounds:
-
-1) Use 'Standard' security mode in Tor Browser, which allows Javascript. This will make the files send over Ajax, which avoids this bug, but has the downside of allowing Javascript execution in the browser.
-
-2) Disable 'Sanitize cross-site suspicious requests' in the NoScript extension's 'Advanced' settings tab, then upload the files.
-
-See the bug report https://github.com/micahflee/onionshare/issues/899 for more information.
-
 # Tips for running Receive Mode
 
 ## Public Mode
