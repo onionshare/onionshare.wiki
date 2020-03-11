@@ -1,0 +1,3 @@
+Although these files have been scanned by many different anti-virus and anti-malware software, there always exists the possibility that a malicious hacker would try something bad just for kicks and succeed. Download at your own risk. Remember, there is a lot of state-sponsored hacking going on.
+
+Otherwise, these are specific film clips designed for a specific population. If you don't like the file4s then you should probably either try searching elsewhere, or you're just plain stupid. 
