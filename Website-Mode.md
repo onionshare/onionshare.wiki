@@ -18,6 +18,16 @@ By default, a random user/password pair will be assigned and will be used for HT
 
 If you enable Public Mode, there will be no HTTP authentication (username/password) required.
 
+# How can I make changes to my website once I'm sharing it?
+
+OnionShare does not share your original website files. Instead, it creates a copy of those files in a temporary folder and shares those copies.
+
+If you make changes to the original files, the website won't automatically show those changes. You would have to stop and start the share again to see those changes. Unfortunately, OnionShare uses a random onion address each time you start it, so the address may change.
+
+You can work around that latter issue by enabling persistence (read on to the next section).
+
+Sharing the original files rather than copies, to avoid this inconvenience, may become possible in a future version of OnionShare. It is being tracked in (https://github.com/micahflee/onionshare/issues/1059)[this issue].
+
 # Persisting the onion address across restarts/outages
 
 Remember that your web service is using your local computer as a server. If you Stop sharing, the website will disappear, and the onion URL won't be reused.
