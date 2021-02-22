@@ -1,12 +1,6 @@
-OnionShare 2.1 ships with a new feature called the 'auto-start timer'.
+# Documentation has moved
 
-This feature can be enabled in the [Settings dialog](https://github.com/micahflee/onionshare/wiki/Configuring-OnionShare), and then its configuration options appear in the main window when you are preparing a share.
-
-# What does the auto-start timer do?
-
-The auto-start timer allows you to schedule a share to start at some time in the future.
-
-When you configure a date and time for an auto-start share, and then click 'Start sharing', OnionShare will say that the share is 'scheduled' rather than starting it immediately. 
+Please visit https://docs.onionshare.org to find the updated (and translated!) documentation.
 
 However, it will display the OnionShare URL (and the HidServAuth if you are using [Stealth Mode](https://github.com/micahflee/onionshare/wiki/Stealth-Onion-Services)) in advance, so that you are able to communicate the URL to your contact before the share starts.
 
