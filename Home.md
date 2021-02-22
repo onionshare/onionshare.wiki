@@ -1,5 +1,5 @@
 Welcome to the OnionShare wiki.
 
-# Menu
+# Documentation has moved
 
-[Documentation](https://docs.onionshare.org)
+Please visit https://docs.onionshare.org to find the updated (and translated!) documentation.
